@@ -1,0 +1,49 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 21 * * *"   # nightly, 03:00 IST
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Check docs match the plan data
+        run: python3 tools/make_docs.py --check
+
+      - name: Build the page
+        run: npm run build
+
+      - name: Run all 608 checks
+        run: npm test
+
+      - name: Upload the built game
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dangerous-delhi-dave
+          path: |
+            dist/dangerous-delhi-dave.html
+            dist/published.html
