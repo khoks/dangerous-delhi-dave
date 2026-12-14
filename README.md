@@ -45,7 +45,7 @@ Without npm: `python3 build2.py` builds, and `node test2/harness.js test2/<set>.
 
 ### Continuous integration
 
-[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push and pull request, and again every night
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push to main and every pull request, and again every night
 (03:00 IST). It checks that `docs/plan.md`, `todo.md` and `analysis.md` still match `review2/` data, builds the page,
 installs Chromium and runs all 608 checks. The built page is kept as a download on each run.
 
