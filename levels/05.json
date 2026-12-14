@@ -1,0 +1,88 @@
+{
+ "id": 5,
+ "par": 130,
+ "dark": 0.25,
+ "name": "DWARKA DDA FLATS",
+ "station": "DWARKA SECTOR 21",
+ "backdrop": "dwarka",
+ "tip": "CLIMB THE BALCONIES, HOP THE ROOFTOPS",
+ "legend": {
+  "#": "cpfloor",
+  "|": "dda",
+  "R": "ddared",
+  "-": "balcony",
+  "O": "cooler",
+  "T": "tank"
+ },
+ "bgLegend": {
+  "d": "ddabg",
+  "w": "clothes",
+  "D": "dish"
+ },
+ "props": [
+  [
+   "scooter",
+   10,
+   21
+  ],
+  [
+   "scooter",
+   58,
+   21
+  ],
+  [
+   "chai",
+   50,
+   21
+  ],
+  [
+   "chai",
+   60,
+   3
+  ],
+  [
+   "pigeons",
+   16,
+   5
+  ],
+  [
+   "pigeons",
+   39,
+   8
+  ],
+  [
+   "pigeons",
+   82,
+   7
+  ],
+  [
+   "matka",
+   18,
+   5
+  ],
+  [
+   "crate",
+   25,
+   21
+  ],
+  [
+   "crate",
+   79,
+   21
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "tip",
+  "legend",
+  "bgLegend",
+  "map",
+  "bgmap",
+  "props"
+ ]
+}

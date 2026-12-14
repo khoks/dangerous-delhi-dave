@@ -1,0 +1,67 @@
+{
+ "id": 6,
+ "par": 145,
+ "dark": 0.6,
+ "name": "THE RIDGE: MALCHA MAHAL",
+ "station": "DHAULA KUAN",
+ "backdrop": "ridge",
+ "tip": "THE HAUNTED HUNTING LODGE. THE EXIT IS UPSTAIRS",
+ "legend": {
+  "#": "ruin",
+  "/": "rstepR",
+  "\\": "rstepL",
+  "_": "ruin",
+  "-": "leaves"
+ },
+ "bgLegend": {
+  "T": "trunk",
+  "r": "ruinbg",
+  "A": "rarch"
+ },
+ "props": [
+  [
+   "owl",
+   8,
+   17
+  ],
+  [
+   "owl",
+   47,
+   11
+  ],
+  [
+   "piao",
+   55,
+   19
+  ],
+  [
+   "matka",
+   30,
+   19
+  ],
+  [
+   "matka",
+   65,
+   19
+  ],
+  [
+   "matka",
+   85,
+   12
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "tip",
+  "legend",
+  "bgLegend",
+  "map",
+  "bgmap",
+  "props"
+ ]
+}

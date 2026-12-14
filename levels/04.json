@@ -1,0 +1,88 @@
+{
+ "id": 4,
+ "par": 115,
+ "dark": 0.45,
+ "name": "LODHI GARDEN: MACHHAR MAHARAJ",
+ "station": "JOR BAGH",
+ "backdrop": "lodhi",
+ "arena": [
+  21,
+  55
+ ],
+ "tip": "THE DENGUE KING! SOAK HIM WHEN HE IS STUCK",
+ "legend": {
+  "#": "lodhi",
+  "g": "lawn",
+  "-": "sledge",
+  "^": "leaves"
+ },
+ "bgLegend": {
+  "i": "lodhibg",
+  "u": "bluetile",
+  "J": "jaali",
+  "T": "trunk",
+  "h": "hedge"
+ },
+ "props": [
+  [
+   "owl",
+   11,
+   8
+  ],
+  [
+   "piao",
+   18,
+   12
+  ],
+  [
+   "matka",
+   3,
+   12
+  ],
+  [
+   "matka",
+   4,
+   12
+  ],
+  [
+   "nal",
+   30,
+   12
+  ],
+  [
+   "nal",
+   47,
+   12
+  ],
+  [
+   "tub",
+   25,
+   12
+  ],
+  [
+   "tub",
+   36,
+   12
+  ],
+  [
+   "tub",
+   52,
+   12
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "arena",
+  "tip",
+  "legend",
+  "bgLegend",
+  "map",
+  "bgmap",
+  "props"
+ ]
+}

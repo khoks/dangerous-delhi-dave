@@ -1,0 +1,67 @@
+{
+ "id": 8,
+ "par": 285,
+ "dark": 0.35,
+ "name": "INDIA GATE: SMOG RAKSHAS",
+ "station": "CENTRAL SECRETARIAT",
+ "backdrop": "indiagate",
+ "arena": [
+  24,
+  65
+ ],
+ "haze": 0.8,
+ "tip": "CLEAR THE AIR, DAVE. DILLI IS WATCHING",
+ "legend": {
+  "#": "kpath",
+  "g": "lawn",
+  "I": "igstone",
+  "-": "sledge"
+ },
+ "bgLegend": {
+  "l": "lamp",
+  "h": "hedge"
+ },
+ "props": [
+  [
+   "balloons",
+   4,
+   12
+  ],
+  [
+   "cart",
+   22,
+   12
+  ],
+  [
+   "matka",
+   12,
+   11
+  ],
+  [
+   "nal",
+   30,
+   12
+  ],
+  [
+   "nal",
+   58,
+   12
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "arena",
+  "haze",
+  "tip",
+  "legend",
+  "bgLegend",
+  "map",
+  "bgmap",
+  "props"
+ ]
+}

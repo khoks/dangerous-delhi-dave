@@ -1,0 +1,344 @@
+{
+ "id": 1,
+ "par": 100,
+ "dark": 0.45,
+ "name": "PURANI HAVELI, CHANDNI CHOWK",
+ "station": "CHANDNI CHOWK",
+ "backdrop": "oldDelhi",
+ "tip": "REACH THE EXIT ON THE ROOF",
+ "shortcut": [
+  "3"
+ ],
+ "lessons": {
+  "matka": [
+   6,
+   17
+  ],
+  "zombie": [
+   12,
+   17
+  ],
+  "stall": [
+   14,
+   15,
+   17
+  ],
+  "low": [
+   16,
+   17
+  ],
+  "door": [
+   17,
+   17
+  ],
+  "spider": [
+   35,
+   14
+  ],
+  "mirror": [
+   46,
+   5
+  ]
+ },
+ "legend": {
+  "#": "road",
+  "F": "flag",
+  "|": "plaster",
+  "=": "stone",
+  "_": "stairfill",
+  "/": "stairR",
+  "\\": "stairL",
+  "-": "beam",
+  "H": "thela",
+  "B": "peti",
+  "O": "tanki",
+  "D": "gateT",
+  "d": "gateB",
+  "~": "planks",
+  ">": "stairRtop",
+  "<": "stairLtop",
+  "T": "sandook",
+  "r": "rooftop",
+  "w": "grille"
+ },
+ "bgLegend": {
+  "a": "iw0",
+  "e": "iw1",
+  "g": "iw2",
+  "h": "iw3",
+  "x": "iwx",
+  "f": "fac",
+  "l": "lantern",
+  "A": "arch",
+  "b": "archB",
+  "R": "cobweb"
+ },
+ "entrance": [
+  17,
+  17
+ ],
+ "props": [
+  [
+   "cow",
+   1,
+   17,
+   -6
+  ],
+  [
+   "rickshaw",
+   70,
+   17,
+   14
+  ],
+  [
+   "chai",
+   36,
+   12
+  ],
+  [
+   "pigeons",
+   22,
+   2
+  ],
+  [
+   "pigeons",
+   46,
+   2
+  ],
+  [
+   "matka",
+   6,
+   17
+  ],
+  [
+   "matka",
+   16,
+   17
+  ],
+  [
+   "matka",
+   27,
+   17
+  ],
+  [
+   "matka",
+   36,
+   17
+  ],
+  [
+   "matka",
+   31,
+   7
+  ],
+  [
+   "crate",
+   54,
+   7
+  ],
+  [
+   "diya",
+   21,
+   17
+  ],
+  [
+   "diya",
+   45,
+   12
+  ],
+  [
+   "diya",
+   25,
+   7
+  ],
+  [
+   "diya",
+   54,
+   2
+  ],
+  [
+   "kite",
+   18,
+   0
+  ]
+ ],
+ "scenery": [
+  [
+   "bldgA",
+   0,
+   576
+  ],
+  [
+   "bldgB",
+   200,
+   576
+  ],
+  [
+   "bldgC",
+   384,
+   576
+  ],
+  [
+   "alley1",
+   140,
+   576
+  ],
+  [
+   "alley2",
+   344,
+   576
+  ],
+  [
+   "windowL",
+   642,
+   416
+  ],
+  [
+   "windowL",
+   770,
+   256
+  ],
+  [
+   "windowL",
+   1010,
+   256
+  ],
+  [
+   "windowL",
+   1826,
+   256
+  ],
+  [
+   "windowL",
+   1826,
+   576
+  ],
+  [
+   "fresco",
+   1280,
+   372
+  ],
+  [
+   "portrait",
+   960,
+   528
+  ],
+  [
+   "sheetSofa",
+   618,
+   416
+  ],
+  [
+   "sheetSofa",
+   1060,
+   256
+  ],
+  [
+   "sheetTall",
+   1304,
+   256
+  ],
+  [
+   "sheetTable",
+   1885,
+   576
+  ],
+  [
+   "column",
+   772,
+   576
+  ],
+  [
+   "column",
+   1228,
+   576
+  ],
+  [
+   "column",
+   1692,
+   576
+  ],
+  [
+   "column",
+   772,
+   416
+  ],
+  [
+   "column",
+   1228,
+   416
+  ],
+  [
+   "column",
+   1692,
+   416
+  ],
+  [
+   "column",
+   772,
+   256
+  ],
+  [
+   "column",
+   1228,
+   256
+  ],
+  [
+   "column",
+   1692,
+   256
+  ],
+  [
+   "jhoomar",
+   666,
+   508
+  ],
+  [
+   "jhoomar",
+   1098,
+   348
+  ],
+  [
+   "stairR5",
+   1280,
+   576
+  ],
+  [
+   "stairL5",
+   832,
+   416
+  ],
+  [
+   "stairR5",
+   1536,
+   256
+  ],
+  [
+   "roofline",
+   608,
+   96
+  ],
+  [
+   "bldgD",
+   2016,
+   576
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "tip",
+  "shortcut",
+  "lessons",
+  "legend",
+  "bgLegend",
+  "entrance",
+  "map",
+  "bgmap",
+  "props",
+  "scenery"
+ ]
+}

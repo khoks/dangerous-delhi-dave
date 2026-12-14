@@ -1,0 +1,1832 @@
+{
+ "clips": {
+  "fx-v16": {
+   "a": -42.6,
+   "bytes": 168481,
+   "file": "snd/fx-v16.mp3",
+   "peak": -25.6,
+   "seconds": 21.0
+  },
+  "fx-v17": {
+   "a": -26.9,
+   "bytes": 168481,
+   "file": "snd/fx-v17.mp3",
+   "peak": -6.8,
+   "seconds": 21.0
+  },
+  "mark-auto": {
+   "a": -27.3,
+   "bytes": 24912,
+   "file": "snd/mark-auto.mp3",
+   "peak": -6.0,
+   "seconds": 3.0
+  },
+  "mark-band": {
+   "a": -16.8,
+   "bytes": 9866,
+   "file": "snd/mark-band.mp3",
+   "peak": -6.0,
+   "seconds": 1.1
+  },
+  "mark-bell": {
+   "a": -20.3,
+   "bytes": 10284,
+   "file": "snd/mark-bell.mp3",
+   "peak": -6.0,
+   "seconds": 1.2
+  },
+  "mark-bus": {
+   "a": -21.2,
+   "bytes": 12373,
+   "file": "snd/mark-bus.mp3",
+   "peak": -6.0,
+   "seconds": 1.5
+  },
+  "mark-chai": {
+   "a": -23.4,
+   "bytes": 7985,
+   "file": "snd/mark-chai.mp3",
+   "peak": -6.0,
+   "seconds": 0.9
+  },
+  "mark-coin": {
+   "a": -18.0,
+   "bytes": 4850,
+   "file": "snd/mark-coin.mp3",
+   "peak": -6.0,
+   "seconds": 0.5
+  },
+  "mark-cooker": {
+   "a": -23.4,
+   "bytes": 15508,
+   "file": "snd/mark-cooker.mp3",
+   "peak": -6.0,
+   "seconds": 1.9
+  },
+  "mark-crackers": {
+   "a": -24.8,
+   "bytes": 16344,
+   "file": "snd/mark-crackers.mp3",
+   "peak": -6.0,
+   "seconds": 2.0
+  },
+  "mark-crow": {
+   "a": -21.1,
+   "bytes": 10075,
+   "file": "snd/mark-crow.mp3",
+   "peak": -6.0,
+   "seconds": 1.2
+  },
+  "mark-dhol": {
+   "a": -26.9,
+   "bytes": 13836,
+   "file": "snd/mark-dhol.mp3",
+   "peak": -6.0,
+   "seconds": 1.6
+  },
+  "mark-growl": {
+   "a": -18.7,
+   "bytes": 9866,
+   "file": "snd/mark-growl.mp3",
+   "peak": -6.0,
+   "seconds": 1.1
+  },
+  "mark-horn": {
+   "a": -17.1,
+   "bytes": 5686,
+   "file": "snd/mark-horn.mp3",
+   "peak": -6.0,
+   "seconds": 0.6
+  },
+  "mark-kite": {
+   "a": -25.0,
+   "bytes": 13836,
+   "file": "snd/mark-kite.mp3",
+   "peak": -6.0,
+   "seconds": 1.6
+  },
+  "mark-koel": {
+   "a": -12.7,
+   "bytes": 27629,
+   "file": "snd/mark-koel.mp3",
+   "peak": -6.0,
+   "seconds": 3.4
+  },
+  "mark-lesson": {
+   "a": -21.1,
+   "bytes": 5059,
+   "file": "snd/mark-lesson.mp3",
+   "peak": -6.0,
+   "seconds": 0.6
+  },
+  "mark-metro": {
+   "a": -18.6,
+   "bytes": 14463,
+   "file": "snd/mark-metro.mp3",
+   "peak": -6.0,
+   "seconds": 1.8
+  },
+  "mark-owl": {
+   "a": -18.8,
+   "bytes": 13418,
+   "file": "snd/mark-owl.mp3",
+   "peak": -6.0,
+   "seconds": 1.6
+  },
+  "mark-smog": {
+   "a": -20.4,
+   "bytes": 13000,
+   "file": "snd/mark-smog.mp3",
+   "peak": -6.0,
+   "seconds": 1.6
+  },
+  "place-baoli": {
+   "a": -31.1,
+   "bytes": 182535,
+   "file": "snd/place-baoli.mp3",
+   "peak": -11.2,
+   "seconds": 26.0
+  },
+  "place-cp": {
+   "a": -29.2,
+   "bytes": 182535,
+   "file": "snd/place-cp.mp3",
+   "peak": -12.0,
+   "seconds": 26.0
+  },
+  "place-lane": {
+   "a": -29.4,
+   "bytes": 182535,
+   "file": "snd/place-lane.mp3",
+   "peak": -12.0,
+   "seconds": 26.0
+  },
+  "place-lodhi": {
+   "a": -31.5,
+   "bytes": 210512,
+   "file": "snd/place-lodhi.mp3",
+   "peak": -13.3,
+   "seconds": 30.0
+  },
+  "place-metro": {
+   "a": -26.6,
+   "bytes": 98421,
+   "file": "snd/place-metro.mp3",
+   "peak": -7.4,
+   "seconds": 14.0
+  },
+  "place-palika": {
+   "a": -28.5,
+   "bytes": 140478,
+   "file": "snd/place-palika.mp3",
+   "peak": -13.1,
+   "seconds": 20.0
+  },
+  "theme-baoli": {
+   "a": -22.7,
+   "bytes": 238071,
+   "file": "snd/theme-baoli.mp3",
+   "peak": -4.6,
+   "seconds": 29.7
+  },
+  "theme-boss": {
+   "a": -23.0,
+   "bytes": 207769,
+   "file": "snd/theme-boss.mp3",
+   "peak": -4.6,
+   "seconds": 25.9
+  },
+  "theme-cp": {
+   "a": -23.7,
+   "bytes": 290107,
+   "file": "snd/theme-cp.mp3",
+   "peak": -4.7,
+   "seconds": 36.2
+  },
+  "theme-cp-palika": {
+   "a": -23.5,
+   "bytes": 290107,
+   "file": "snd/theme-cp-palika.mp3",
+   "peak": -4.8,
+   "seconds": 36.2
+  },
+  "theme-purani": {
+   "a": -24.1,
+   "bytes": 312468,
+   "file": "snd/theme-purani.mp3",
+   "peak": -4.7,
+   "seconds": 39.0
+  },
+  "theme-title": {
+   "a": -22.8,
+   "bytes": 261268,
+   "file": "snd/theme-title.mp3",
+   "peak": -6.9,
+   "seconds": 32.6
+  },
+  "tour": {
+   "a": -22.0,
+   "bytes": 848501,
+   "file": "snd/tour.mp3",
+   "peak": -2.4,
+   "seconds": 106.0
+  }
+ },
+ "fx": [
+  {
+   "a": -23.3,
+   "a16": -55.3,
+   "name": "absorb",
+   "peak": -8.8,
+   "peak16": -44.8,
+   "raw": -12.2
+  },
+  {
+   "a": -18.5,
+   "a16": null,
+   "name": "bhoot",
+   "peak": -6.6,
+   "peak16": null,
+   "raw": -10.0
+  },
+  {
+   "a": -18.6,
+   "a16": -37.4,
+   "name": "boom",
+   "peak": -4.6,
+   "peak16": -24.0,
+   "raw": -8.0
+  },
+  {
+   "a": -21.2,
+   "a16": -41.3,
+   "name": "boss",
+   "peak": -6.6,
+   "peak16": -26.7,
+   "raw": -10.0
+  },
+  {
+   "a": -11.7,
+   "a16": -27.5,
+   "name": "bossdown",
+   "peak": -5.4,
+   "peak16": -23.4,
+   "raw": -8.8
+  },
+  {
+   "a": -23.0,
+   "a16": -47.7,
+   "name": "buzz",
+   "peak": -11.5,
+   "peak16": -36.2,
+   "raw": -14.9
+  },
+  {
+   "a": -23.0,
+   "a16": -38.4,
+   "name": "chatter",
+   "peak": -19.1,
+   "peak16": -34.5,
+   "raw": -22.5
+  },
+  {
+   "a": -18.1,
+   "a16": -33.9,
+   "name": "checkpoint",
+   "peak": -8.9,
+   "peak16": -29.7,
+   "raw": -12.3
+  },
+  {
+   "a": -13.9,
+   "a16": -29.4,
+   "name": "cheer",
+   "peak": -11.7,
+   "peak16": -27.3,
+   "raw": -15.2
+  },
+  {
+   "a": -14.0,
+   "a16": -29.5,
+   "name": "combo",
+   "peak": -12.5,
+   "peak16": -27.9,
+   "raw": -15.9
+  },
+  {
+   "a": -23.7,
+   "a16": -59.1,
+   "name": "cough",
+   "peak": -6.8,
+   "peak16": -46.2,
+   "raw": -10.2
+  },
+  {
+   "a": -19.1,
+   "a16": null,
+   "name": "crackers",
+   "peak": -7.3,
+   "peak16": null,
+   "raw": -10.7
+  },
+  {
+   "a": -18.4,
+   "a16": -33.9,
+   "name": "cure",
+   "peak": -15.5,
+   "peak16": -30.8,
+   "raw": -18.9
+  },
+  {
+   "a": -13.6,
+   "a16": -29.1,
+   "name": "die",
+   "peak": -9.0,
+   "peak16": -24.0,
+   "raw": -12.4
+  },
+  {
+   "a": -22.2,
+   "a16": -40.5,
+   "name": "dive",
+   "peak": -14.4,
+   "peak16": -32.7,
+   "raw": -17.8
+  },
+  {
+   "a": -12.5,
+   "a16": -28.1,
+   "name": "door",
+   "peak": -3.6,
+   "peak16": -25.3,
+   "raw": -7.1
+  },
+  {
+   "a": -16.5,
+   "a16": -32.0,
+   "name": "doorin",
+   "peak": -12.1,
+   "peak16": -27.5,
+   "raw": -15.6
+  },
+  {
+   "a": -15.6,
+   "a16": -31.1,
+   "name": "doorout",
+   "peak": -12.5,
+   "peak16": -27.9,
+   "raw": -15.9
+  },
+  {
+   "a": -29.9,
+   "a16": -49.0,
+   "name": "drip",
+   "peak": -21.3,
+   "peak16": -40.2,
+   "raw": -24.7
+  },
+  {
+   "a": -17.9,
+   "a16": -47.2,
+   "name": "dry",
+   "peak": -4.8,
+   "peak16": -29.6,
+   "raw": -8.2
+  },
+  {
+   "a": -22.2,
+   "a16": -37.3,
+   "name": "empty",
+   "peak": -14.1,
+   "peak16": -29.5,
+   "raw": -17.5
+  },
+  {
+   "a": -13.1,
+   "a16": -27.9,
+   "name": "extralife",
+   "peak": -6.6,
+   "peak16": -25.8,
+   "raw": -10.0
+  },
+  {
+   "a": -23.1,
+   "a16": -51.1,
+   "name": "flutter",
+   "peak": -10.2,
+   "peak16": -42.3,
+   "raw": -13.6
+  },
+  {
+   "a": -19.7,
+   "a16": -35.2,
+   "name": "full",
+   "peak": -15.5,
+   "peak16": -31.0,
+   "raw": -18.9
+  },
+  {
+   "a": -14.6,
+   "a16": -30.0,
+   "name": "gameover",
+   "peak": -11.1,
+   "peak16": -26.6,
+   "raw": -14.6
+  },
+  {
+   "a": -23.0,
+   "a16": -45.3,
+   "name": "groan",
+   "peak": -8.4,
+   "peak16": -30.7,
+   "raw": -11.8
+  },
+  {
+   "a": -20.5,
+   "a16": -41.7,
+   "name": "hiss",
+   "peak": -13.3,
+   "peak16": -35.3,
+   "raw": -16.7
+  },
+  {
+   "a": -19.1,
+   "a16": -37.6,
+   "name": "hit",
+   "peak": -8.7,
+   "peak16": -27.5,
+   "raw": -12.1
+  },
+  {
+   "a": -17.6,
+   "a16": -32.9,
+   "name": "hurt",
+   "peak": -10.0,
+   "peak16": -25.6,
+   "raw": -13.4
+  },
+  {
+   "a": -17.3,
+   "a16": -32.8,
+   "name": "jump",
+   "peak": -12.5,
+   "peak16": -27.9,
+   "raw": -15.9
+  },
+  {
+   "a": -12.0,
+   "a16": -27.5,
+   "name": "kulhad",
+   "peak": -9.9,
+   "peak16": -25.2,
+   "raw": -13.3
+  },
+  {
+   "a": -33.2,
+   "a16": -61.6,
+   "name": "land",
+   "peak": -17.0,
+   "peak16": -46.3,
+   "raw": -20.4
+  },
+  {
+   "a": -23.9,
+   "a16": -41.6,
+   "name": "leap",
+   "peak": -17.7,
+   "peak16": -35.4,
+   "raw": -21.1
+  },
+  {
+   "a": -22.1,
+   "a16": null,
+   "name": "lesson",
+   "peak": -14.8,
+   "peak16": null,
+   "raw": -18.2
+  },
+  {
+   "a": -23.1,
+   "a16": -38.6,
+   "name": "locked",
+   "peak": -12.5,
+   "peak16": -27.9,
+   "raw": -15.9
+  },
+  {
+   "a": -21.0,
+   "a16": -41.6,
+   "name": "low",
+   "peak": -11.9,
+   "peak16": -32.4,
+   "raw": -15.3
+  },
+  {
+   "a": -19.5,
+   "a16": -36.2,
+   "name": "menu",
+   "peak": -12.9,
+   "peak16": -29.5,
+   "raw": -16.3
+  },
+  {
+   "a": -17.8,
+   "a16": null,
+   "name": "metro",
+   "peak": -10.7,
+   "peak16": null,
+   "raw": -14.1
+  },
+  {
+   "a": -16.2,
+   "a16": -34.5,
+   "name": "mkill",
+   "peak": -7.9,
+   "peak16": -25.8,
+   "raw": -11.3
+  },
+  {
+   "a": -23.7,
+   "a16": -44.7,
+   "name": "moo",
+   "peak": -10.2,
+   "peak16": -30.8,
+   "raw": -13.6
+  },
+  {
+   "a": -12.7,
+   "a16": -28.1,
+   "name": "pickup",
+   "peak": -11.0,
+   "peak16": -26.4,
+   "raw": -14.4
+  },
+  {
+   "a": -24.3,
+   "a16": -46.9,
+   "name": "refill",
+   "peak": -13.2,
+   "peak16": -35.7,
+   "raw": -16.6
+  },
+  {
+   "a": -22.1,
+   "a16": -55.8,
+   "name": "rumble",
+   "peak": -7.1,
+   "peak16": -43.2,
+   "raw": -10.5
+  },
+  {
+   "a": -21.8,
+   "a16": -40.2,
+   "name": "screech",
+   "peak": -16.6,
+   "peak16": -35.0,
+   "raw": -20.1
+  },
+  {
+   "a": -15.3,
+   "a16": -30.9,
+   "name": "select",
+   "peak": -12.5,
+   "peak16": -27.9,
+   "raw": -15.9
+  },
+  {
+   "a": -21.5,
+   "a16": -36.7,
+   "name": "settle",
+   "peak": -13.7,
+   "peak16": -28.9,
+   "raw": -17.1
+  },
+  {
+   "a": -20.4,
+   "a16": -38.8,
+   "name": "shatter",
+   "peak": -10.1,
+   "peak16": -29.7,
+   "raw": -13.5
+  },
+  {
+   "a": -19.8,
+   "a16": -38.9,
+   "name": "shoot",
+   "peak": -7.5,
+   "peak16": -29.4,
+   "raw": -11.0
+  },
+  {
+   "a": -19.4,
+   "a16": null,
+   "name": "smognear",
+   "peak": -9.7,
+   "peak16": null,
+   "raw": -13.2
+  },
+  {
+   "a": -23.2,
+   "a16": -57.0,
+   "name": "spit",
+   "peak": -7.8,
+   "peak16": -43.8,
+   "raw": -11.2
+  },
+  {
+   "a": -21.8,
+   "a16": -49.5,
+   "name": "splat",
+   "peak": -6.8,
+   "peak16": -37.2,
+   "raw": -10.2
+  },
+  {
+   "a": -22.3,
+   "a16": -37.9,
+   "name": "squeak",
+   "peak": -20.2,
+   "peak16": -35.7,
+   "raw": -23.6
+  },
+  {
+   "a": -13.8,
+   "a16": -29.2,
+   "name": "start",
+   "peak": -11.1,
+   "peak16": -26.6,
+   "raw": -14.6
+  },
+  {
+   "a": -22.9,
+   "a16": -53.6,
+   "name": "throw",
+   "peak": -9.0,
+   "peak16": -40.2,
+   "raw": -12.4
+  },
+  {
+   "a": -22.6,
+   "a16": -53.2,
+   "name": "thud",
+   "peak": -6.6,
+   "peak16": -41.3,
+   "raw": -10.0
+  },
+  {
+   "a": -22.1,
+   "a16": -37.6,
+   "name": "tink",
+   "peak": -16.9,
+   "peak16": -32.4,
+   "raw": -20.3
+  },
+  {
+   "a": -14.2,
+   "a16": null,
+   "name": "token",
+   "peak": -7.6,
+   "peak16": null,
+   "raw": -11.0
+  },
+  {
+   "a": -13.1,
+   "a16": -28.6,
+   "name": "unlock",
+   "peak": -11.1,
+   "peak16": -26.6,
+   "raw": -14.6
+  },
+  {
+   "a": -12.4,
+   "a16": -27.9,
+   "name": "victory",
+   "peak": -10.4,
+   "peak16": -25.8,
+   "raw": -13.8
+  },
+  {
+   "a": -22.5,
+   "a16": -41.2,
+   "name": "wail",
+   "peak": -15.6,
+   "peak16": -34.3,
+   "raw": -19.1
+  },
+  {
+   "a": -19.7,
+   "a16": -35.2,
+   "name": "water",
+   "peak": -13.5,
+   "peak16": -29.5,
+   "raw": -16.9
+  },
+  {
+   "a": -20.1,
+   "a16": -35.6,
+   "name": "zap",
+   "peak": -16.9,
+   "peak16": -32.3,
+   "raw": -20.3
+  }
+ ],
+ "heard": [
+  {
+   "alone": 8.7,
+   "aloneHz": 2016,
+   "at": 0.8,
+   "bed": "lane",
+   "busy": 5.5,
+   "busyHz": 2016,
+   "level": "1",
+   "mark": "bell",
+   "theme": "purani",
+   "typical": 9.5,
+   "typicalHz": 2016
+  },
+  {
+   "alone": 6.2,
+   "aloneHz": 3200,
+   "at": 0.8,
+   "bed": "lane",
+   "busy": 4.5,
+   "busyHz": 3200,
+   "level": "1",
+   "mark": "cooker",
+   "theme": "purani",
+   "typical": 9.5,
+   "typicalHz": 3200
+  },
+  {
+   "alone": 12.6,
+   "aloneHz": 400,
+   "at": 0.9,
+   "bed": "lane",
+   "busy": -2.0,
+   "busyHz": 2016,
+   "level": "1",
+   "mark": "auto",
+   "theme": "purani",
+   "typical": 6.7,
+   "typicalHz": 400
+  },
+  {
+   "alone": 10.9,
+   "aloneHz": 400,
+   "at": 0.9,
+   "bed": "cp",
+   "busy": 3.1,
+   "busyHz": 400,
+   "level": "2",
+   "mark": "auto",
+   "theme": "cp",
+   "typical": 6.5,
+   "typicalHz": 400
+  },
+  {
+   "alone": 12.0,
+   "aloneHz": 8063,
+   "at": 0.8,
+   "bed": "cp",
+   "busy": 6.5,
+   "busyHz": 8063,
+   "level": "2",
+   "mark": "bus",
+   "theme": "cp",
+   "typical": 12.9,
+   "typicalHz": 8063
+  },
+  {
+   "alone": 8.7,
+   "aloneHz": 504,
+   "at": 0.7,
+   "bed": "cp",
+   "busy": 0.0,
+   "busyHz": 1008,
+   "level": "2",
+   "mark": "horn",
+   "theme": "cp",
+   "typical": 9.6,
+   "typicalHz": 1008
+  },
+  {
+   "alone": 12.3,
+   "aloneHz": 400,
+   "at": 0.6,
+   "bed": "baoli",
+   "busy": 5.1,
+   "busyHz": 400,
+   "level": "3",
+   "mark": "owl",
+   "theme": "baoli",
+   "typical": 8.4,
+   "typicalHz": 400
+  },
+  {
+   "alone": 23.7,
+   "aloneHz": 1600,
+   "at": 0.8,
+   "bed": "lodhi",
+   "busy": null,
+   "level": "4",
+   "mark": "koel",
+   "theme": null,
+   "typical": null
+  },
+  {
+   "alone": 21.1,
+   "aloneHz": 400,
+   "at": 0.6,
+   "bed": "lodhi",
+   "busy": null,
+   "level": "4",
+   "mark": "owl",
+   "theme": null,
+   "typical": null
+  },
+  {
+   "alone": 9.5,
+   "aloneHz": 3200,
+   "at": 1.1,
+   "bed": "cp",
+   "busy": 1.8,
+   "busyHz": 3200,
+   "level": "5",
+   "mark": "cooker",
+   "theme": "cp",
+   "typical": 5.5,
+   "typicalHz": 3200
+  },
+  {
+   "alone": 6.0,
+   "aloneHz": 8063,
+   "at": 1.3,
+   "bed": "cp",
+   "busy": 2.1,
+   "busyHz": 6400,
+   "level": "5",
+   "mark": "kite",
+   "theme": "cp",
+   "typical": 6.9,
+   "typicalHz": 8063
+  },
+  {
+   "alone": 8.3,
+   "aloneHz": 504,
+   "at": 1.2,
+   "bed": "cp",
+   "busy": 0.3,
+   "busyHz": 1270,
+   "level": "5",
+   "mark": "crow",
+   "theme": "cp",
+   "typical": 8.6,
+   "typicalHz": 504
+  },
+  {
+   "alone": 22.4,
+   "aloneHz": 400,
+   "at": 0.7,
+   "bed": "lodhi",
+   "busy": 6.6,
+   "busyHz": 400,
+   "level": "6",
+   "mark": "owl",
+   "theme": "baoli",
+   "typical": 10.1,
+   "typicalHz": 400
+  },
+  {
+   "alone": 8.2,
+   "aloneHz": 1600,
+   "at": 1.2,
+   "bed": "open",
+   "busy": -0.4,
+   "busyHz": 2016,
+   "level": "7",
+   "mark": "crow",
+   "theme": "purani",
+   "typical": 12.0,
+   "typicalHz": 504
+  },
+  {
+   "alone": 8.0,
+   "aloneHz": 1008,
+   "at": 0.6,
+   "bed": "open",
+   "busy": null,
+   "level": "8",
+   "mark": "horn",
+   "theme": null,
+   "typical": null
+  }
+ ],
+ "info": {
+  "bedAlone": 2.2,
+  "beds": [
+   {
+    "a": -39.57621401949979,
+    "name": "lane",
+    "peak": -22.273889371410377,
+    "seconds": 30
+   },
+   {
+    "a": -39.57621401822929,
+    "name": "cp",
+    "peak": -22.112413327651016,
+    "seconds": 30
+   },
+   {
+    "a": -38.41637507952558,
+    "name": "palika",
+    "peak": -23.191720011468195,
+    "seconds": 24
+   },
+   {
+    "a": -41.411621484772056,
+    "name": "baoli",
+    "peak": -21.46838788584081,
+    "seconds": 30
+   },
+   {
+    "a": -41.41162148562857,
+    "name": "lodhi",
+    "peak": -23.349056148809375,
+    "seconds": 30
+   },
+   {
+    "a": -41.41162148545601,
+    "name": "open",
+    "peak": -23.236366493273955,
+    "seconds": 30
+   },
+   {
+    "a": -37.72113295253005,
+    "name": "metro",
+    "peak": -22.272242376894425,
+    "seconds": 16.2
+   }
+  ],
+  "level": 0.05,
+  "marks": [
+   {
+    "a50": -28.595743953860797,
+    "lvl": 0.1,
+    "name": "horn",
+    "peak": -19.99999987057016,
+    "seconds": 0.46346875
+   },
+   {
+    "a50": -29.736697551177734,
+    "lvl": 0.13,
+    "name": "auto",
+    "peak": -17.721133272459802,
+    "seconds": 2.8751875
+   },
+   {
+    "a50": -29.726458875610646,
+    "lvl": 0.09,
+    "name": "bell",
+    "peak": -20.915149466067263,
+    "seconds": 1.0346875
+   },
+   {
+    "a50": -28.651715767495823,
+    "lvl": 0.1,
+    "name": "bus",
+    "peak": -19.99999987057016,
+    "seconds": 1.304
+   },
+   {
+    "a50": -14.208069778899794,
+    "lvl": 0.45,
+    "name": "metro",
+    "peak": -6.935749954590626,
+    "seconds": 1.69803125
+   },
+   {
+    "a50": -35.14398480629636,
+    "lvl": 0.07,
+    "name": "cooker",
+    "peak": -23.09803916273491,
+    "seconds": 1.7019375
+   },
+   {
+    "a50": -16.624647496391795,
+    "lvl": 0.6,
+    "name": "dhol",
+    "peak": -4.43697464718089,
+    "seconds": 1.59765625
+   },
+   {
+    "a50": -10.945704877053393,
+    "lvl": 0.6,
+    "name": "band",
+    "peak": -4.43697464718089,
+    "seconds": 1.09715625
+   },
+   {
+    "a50": -13.80669352689706,
+    "lvl": 0.6,
+    "name": "chai",
+    "peak": -4.43697464718089,
+    "seconds": 0.760125
+   },
+   {
+    "a50": -10.510381282183241,
+    "lvl": 0.6,
+    "name": "coin",
+    "peak": -4.43697464718089,
+    "seconds": 0.369
+   },
+   {
+    "a50": -26.30429300269617,
+    "lvl": 0.06,
+    "name": "koel",
+    "peak": -24.43697518647189,
+    "seconds": 3.199625
+   },
+   {
+    "a50": -33.90181759704189,
+    "lvl": 0.08,
+    "name": "crow",
+    "peak": -21.938200454305893,
+    "seconds": 1.0181875
+   },
+   {
+    "a50": -35.99278703189992,
+    "lvl": 0.07,
+    "name": "kite",
+    "peak": -23.09803916273491,
+    "seconds": 1.4884375
+   },
+   {
+    "a50": -16.01823787756747,
+    "lvl": 0.5,
+    "name": "growl",
+    "peak": -6.020599913279624,
+    "seconds": 1.07746875
+   },
+   {
+    "a50": -17.17849936645614,
+    "lvl": 0.55,
+    "name": "crackers",
+    "peak": -5.192746021853537,
+    "seconds": 1.81296875
+   },
+   {
+    "a50": -18.903608732362866,
+    "lvl": 0.28,
+    "name": "lesson",
+    "peak": -11.056839336175662,
+    "seconds": 0.49396875
+   },
+   {
+    "a50": -15.657303812760116,
+    "lvl": 0.5,
+    "name": "smog",
+    "peak": -6.020599913279624,
+    "seconds": 1.49878125
+   },
+   {
+    "a50": -23.30440967719028,
+    "lvl": 0.2,
+    "name": "drip",
+    "peak": -13.979399957290536,
+    "seconds": 0.09153125
+   },
+   {
+    "a50": -31.155166079007973,
+    "lvl": 0.07,
+    "name": "owl",
+    "peak": -23.09803916273491,
+    "seconds": 1.426
+   },
+   {
+    "a50": -23.97614205178244,
+    "lvl": 0.12,
+    "name": "bat",
+    "peak": -18.41637527319227,
+    "seconds": 0.21103125
+   },
+   {
+    "a50": -24.701043455818112,
+    "lvl": 0.16,
+    "name": "pigeon",
+    "peak": -15.91760054102627,
+    "seconds": 1.0031875
+   }
+  ],
+  "places": {
+   "1": {
+    "bed": "lane",
+    "marks": [
+     [
+      "bell",
+      9,
+      22,
+      0.8
+     ],
+     [
+      "cooker",
+      16,
+      40,
+      0.8
+     ],
+     [
+      "auto",
+      14,
+      34,
+      0.9
+     ]
+    ],
+    "theme": "purani"
+   },
+   "2": {
+    "bed": "cp",
+    "marks": [
+     [
+      "auto",
+      9,
+      22,
+      0.9
+     ],
+     [
+      "bus",
+      15,
+      36,
+      0.8
+     ],
+     [
+      "horn",
+      7,
+      16,
+      0.7
+     ]
+    ],
+    "theme": "cp",
+    "under": {
+     "bed": "palika",
+     "layer": "palika",
+     "marks": [],
+     "row": 12
+    }
+   },
+   "3": {
+    "bed": "baoli",
+    "marks": [
+     [
+      "owl",
+      20,
+      45,
+      0.6
+     ]
+    ],
+    "theme": "baoli"
+   },
+   "4": {
+    "bed": "lodhi",
+    "bossTheme": "boss",
+    "marks": [
+     [
+      "koel",
+      18,
+      40,
+      0.8
+     ],
+     [
+      "owl",
+      22,
+      50,
+      0.6
+     ]
+    ],
+    "theme": null
+   },
+   "5": {
+    "bed": "cp",
+    "marks": [
+     [
+      "cooker",
+      14,
+      34,
+      1.1
+     ],
+     [
+      "kite",
+      8,
+      20,
+      1.3
+     ],
+     [
+      "crow",
+      12,
+      30,
+      1.2
+     ]
+    ],
+    "theme": "cp"
+   },
+   "6": {
+    "bed": "lodhi",
+    "marks": [
+     [
+      "owl",
+      14,
+      34,
+      0.7
+     ]
+    ],
+    "theme": "baoli"
+   },
+   "7": {
+    "bed": "open",
+    "marks": [
+     [
+      "crow",
+      10,
+      26,
+      1.2
+     ]
+    ],
+    "theme": "purani"
+   },
+   "8": {
+    "bed": "open",
+    "bossTheme": "boss",
+    "marks": [
+     [
+      "horn",
+      12,
+      30,
+      0.6
+     ]
+    ],
+    "theme": null
+   }
+  },
+  "rate": 32000,
+  "themes": [
+   {
+    "a": -26.020599913494426,
+    "bars": 16,
+    "bpm": 120,
+    "layers": [
+     "base"
+    ],
+    "ms": 276,
+    "name": "title",
+    "notes": 587,
+    "peak": -9.535034947722654,
+    "seconds": 32,
+    "swing": 0,
+    "title": "Baraat",
+    "voices": [
+     [
+      "lead",
+      "brass",
+      "base"
+     ],
+     [
+      "low",
+      "brass",
+      "base"
+     ],
+     [
+      "alto",
+      "brass",
+      "base"
+     ],
+     [
+      "pah",
+      "stab",
+      "base"
+     ],
+     [
+      "bass",
+      "bass",
+      "base"
+     ],
+     [
+      "drums",
+      "kit",
+      "base"
+     ],
+     [
+      "cym",
+      "kit",
+      "base"
+     ]
+    ]
+   },
+   {
+    "a": -27.43065108870042,
+    "bars": 16,
+    "bpm": 100,
+    "layers": [
+     "base"
+    ],
+    "ms": 280,
+    "name": "purani",
+    "notes": 366,
+    "peak": -7.958800044010912,
+    "seconds": 38.4,
+    "swing": 0,
+    "title": "Purani Dilli",
+    "voices": [
+     [
+      "lead",
+      "reed",
+      "base"
+     ],
+     [
+      "drone",
+      "drone",
+      "base"
+     ],
+     [
+      "tan",
+      "pluck",
+      "base"
+     ],
+     [
+      "dholak",
+      "kit",
+      "base"
+     ],
+     [
+      "clap",
+      "kit",
+      "base"
+     ]
+    ]
+   },
+   {
+    "a": -26.890994558524927,
+    "bars": 16,
+    "bpm": 108,
+    "layers": [
+     "base",
+     "palika"
+    ],
+    "ms": 176,
+    "name": "cp",
+    "notes": 878,
+    "peak": -7.958800044010912,
+    "seconds": 35.55555555555556,
+    "swing": 0.2,
+    "title": "Connaught Place",
+    "voices": [
+     [
+      "lead",
+      "sq",
+      "base"
+     ],
+     [
+      "chord",
+      "pl",
+      "base"
+     ],
+     [
+      "bass",
+      "bass",
+      "base"
+     ],
+     [
+      "drums",
+      "kit",
+      "base"
+     ],
+     [
+      "hat",
+      "kit",
+      "base"
+     ],
+     [
+      "arp",
+      "bleep",
+      "palika"
+     ]
+    ]
+   },
+   {
+    "a": -26.239230614457256,
+    "bars": 16,
+    "bpm": 152,
+    "layers": [
+     "base"
+    ],
+    "ms": 206,
+    "name": "boss",
+    "notes": 485,
+    "peak": -7.958800044010912,
+    "seconds": 25.263157894736842,
+    "swing": 0,
+    "title": "Tabla sprint",
+    "voices": [
+     [
+      "lead",
+      "whine",
+      "base"
+     ],
+     [
+      "bass",
+      "bass",
+      "base"
+     ],
+     [
+      "drone",
+      "drone",
+      "base"
+     ],
+     [
+      "tabla",
+      "kit",
+      "base"
+     ]
+    ]
+   },
+   {
+    "a": -26.020599911878204,
+    "bars": 8,
+    "bpm": 66,
+    "layers": [
+     "base"
+    ],
+    "ms": 97,
+    "name": "baoli",
+    "notes": 29,
+    "peak": -8.011900773886902,
+    "seconds": 29.09090909090909,
+    "swing": 0,
+    "title": "Baoli",
+    "voices": [
+     [
+      "lead",
+      "pluck",
+      "base"
+     ],
+     [
+      "drone",
+      "drone",
+      "base"
+     ]
+    ]
+   }
+  ]
+ },
+ "over": [
+  {
+   "busy": -6.4,
+   "name": "land",
+   "typical": 4.9
+  },
+  {
+   "busy": -4.5,
+   "name": "drip",
+   "typical": 5.7
+  },
+  {
+   "busy": -1.6,
+   "name": "refill",
+   "typical": 11.3
+  },
+  {
+   "busy": 1.5,
+   "name": "lesson",
+   "typical": 13.9
+  },
+  {
+   "busy": 2.3,
+   "name": "cough",
+   "typical": 15.4
+  },
+  {
+   "busy": 3.2,
+   "name": "rumble",
+   "typical": 15.5
+  },
+  {
+   "busy": 3.2,
+   "name": "thud",
+   "typical": 13.8
+  },
+  {
+   "busy": 3.3,
+   "name": "absorb",
+   "typical": 13.5
+  },
+  {
+   "busy": 3.5,
+   "name": "moo",
+   "typical": 12.8
+  },
+  {
+   "busy": 3.7,
+   "name": "low",
+   "typical": 9.7
+  },
+  {
+   "busy": 3.7,
+   "name": "groan",
+   "typical": 14.3
+  },
+  {
+   "busy": 3.8,
+   "name": "buzz",
+   "typical": 17.4
+  },
+  {
+   "busy": 4.7,
+   "name": "locked",
+   "typical": 13.9
+  },
+  {
+   "busy": 4.8,
+   "name": "wail",
+   "typical": 19.4
+  },
+  {
+   "busy": 5.2,
+   "name": "menu",
+   "typical": 15.3
+  },
+  {
+   "busy": 5.5,
+   "name": "splat",
+   "typical": 15.8
+  },
+  {
+   "busy": 5.7,
+   "name": "throw",
+   "typical": 15.3
+  },
+  {
+   "busy": 5.8,
+   "name": "spit",
+   "typical": 15.0
+  },
+  {
+   "busy": 5.9,
+   "name": "tink",
+   "typical": 13.8
+  },
+  {
+   "busy": 6.1,
+   "name": "flutter",
+   "typical": 15.5
+  },
+  {
+   "busy": 6.3,
+   "name": "empty",
+   "typical": 15.2
+  },
+  {
+   "busy": 6.3,
+   "name": "settle",
+   "typical": 21.0
+  },
+  {
+   "busy": 6.5,
+   "name": "screech",
+   "typical": 13.1
+  },
+  {
+   "busy": 6.6,
+   "name": "metro",
+   "typical": 19.5
+  },
+  {
+   "busy": 6.8,
+   "name": "smognear",
+   "typical": 18.7
+  },
+  {
+   "busy": 7.0,
+   "name": "chatter",
+   "typical": 16.2
+  },
+  {
+   "busy": 7.2,
+   "name": "leap",
+   "typical": 11.3
+  },
+  {
+   "busy": 7.2,
+   "name": "zap",
+   "typical": 15.2
+  },
+  {
+   "busy": 7.3,
+   "name": "bhoot",
+   "typical": 20.4
+  },
+  {
+   "busy": 7.8,
+   "name": "hit",
+   "typical": 20.1
+  },
+  {
+   "busy": 7.9,
+   "name": "boom",
+   "typical": 17.0
+  },
+  {
+   "busy": 7.9,
+   "name": "dive",
+   "typical": 17.4
+  },
+  {
+   "busy": 8.1,
+   "name": "squeak",
+   "typical": 16.2
+  },
+  {
+   "busy": 8.4,
+   "name": "doorin",
+   "typical": 20.7
+  },
+  {
+   "busy": 8.8,
+   "name": "boss",
+   "typical": 16.9
+  },
+  {
+   "busy": 9.1,
+   "name": "doorout",
+   "typical": 20.2
+  },
+  {
+   "busy": 9.3,
+   "name": "shatter",
+   "typical": 18.7
+  },
+  {
+   "busy": 9.4,
+   "name": "dry",
+   "typical": 26.9
+  },
+  {
+   "busy": 9.6,
+   "name": "shoot",
+   "typical": 15.5
+  },
+  {
+   "busy": 9.8,
+   "name": "jump",
+   "typical": 18.2
+  },
+  {
+   "busy": 9.8,
+   "name": "hiss",
+   "typical": 19.3
+  },
+  {
+   "busy": 9.9,
+   "name": "crackers",
+   "typical": 26.2
+  },
+  {
+   "busy": 11.1,
+   "name": "full",
+   "typical": 21.3
+  },
+  {
+   "busy": 11.6,
+   "name": "water",
+   "typical": 21.9
+  },
+  {
+   "busy": 11.8,
+   "name": "hurt",
+   "typical": 25.0
+  },
+  {
+   "busy": 12.5,
+   "name": "mkill",
+   "typical": 26.3
+  },
+  {
+   "busy": 13.0,
+   "name": "checkpoint",
+   "typical": 21.6
+  },
+  {
+   "busy": 13.2,
+   "name": "gameover",
+   "typical": 26.7
+  },
+  {
+   "busy": 14.5,
+   "name": "extralife",
+   "typical": 26.4
+  },
+  {
+   "busy": 15.7,
+   "name": "select",
+   "typical": 24.9
+  },
+  {
+   "busy": 15.9,
+   "name": "cure",
+   "typical": 21.3
+  },
+  {
+   "busy": 17.2,
+   "name": "pickup",
+   "typical": 26.7
+  },
+  {
+   "busy": 17.4,
+   "name": "die",
+   "typical": 30.1
+  },
+  {
+   "busy": 17.5,
+   "name": "combo",
+   "typical": 23.9
+  },
+  {
+   "busy": 17.5,
+   "name": "unlock",
+   "typical": 25.4
+  },
+  {
+   "busy": 17.7,
+   "name": "start",
+   "typical": 28.8
+  },
+  {
+   "busy": 18.3,
+   "name": "cheer",
+   "typical": 23.8
+  },
+  {
+   "busy": 18.4,
+   "name": "token",
+   "typical": 22.3
+  },
+  {
+   "busy": 19.0,
+   "name": "door",
+   "typical": 28.7
+  },
+  {
+   "busy": 19.1,
+   "name": "bossdown",
+   "typical": 28.7
+  },
+  {
+   "busy": 20.8,
+   "name": "victory",
+   "typical": 30.2
+  },
+  {
+   "busy": 21.0,
+   "name": "kulhad",
+   "typical": 28.7
+  }
+ ],
+ "scenes": [
+  {
+   "a": -21.0,
+   "name": "title",
+   "peak": -3.7
+  },
+  {
+   "a": -22.4,
+   "name": "level 1",
+   "peak": -4.0
+  },
+  {
+   "a": -22.0,
+   "name": "level 2",
+   "peak": -2.5
+  },
+  {
+   "a": -22.0,
+   "name": "level 2 (Palika)",
+   "peak": -2.4
+  },
+  {
+   "a": -21.1,
+   "name": "level 3",
+   "peak": -2.6
+  },
+  {
+   "a": -29.0,
+   "name": "level 4",
+   "peak": -4.8
+  },
+  {
+   "a": -20.6,
+   "name": "level 4 (boss)",
+   "peak": -2.4
+  },
+  {
+   "a": -21.9,
+   "name": "tour",
+   "peak": -2.4
+  }
+ ]
+}

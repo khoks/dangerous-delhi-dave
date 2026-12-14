@@ -1,0 +1,132 @@
+<title>Dangerous Delhi Dave</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<style>
+  /* One deliberate look: a DOS cabinet at night in Delhi — ink-indigo room, saffron/green accents. */
+  :root {
+    --ink: #0b0712;          /* room */
+    --bezel: #1c1428;        /* screen surround */
+    --line: #3a2d4d;         /* hairlines */
+    --saffron: #ff9933;      /* accent 1 */
+    --green: #20a83a;        /* accent 2 */
+    --water: #5ac8ff;        /* pichkari */
+    --text: #e9defa;         /* labels */
+    --dim: #8f84a8;          /* secondary */
+    --pixel: "Press Start 2P", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    color-scheme: dark;
+  }
+  html, body { height: 100%; }
+  html { box-sizing: border-box; }      /* the host pads the page by the phone's top and bottom safe areas; keep the page inside them */
+  body { margin: 0; background: var(--ink); color: var(--text); overflow: hidden;
+    -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+    background-image: radial-gradient(120% 70% at 50% 0%, #1d1230 0%, var(--ink) 60%); }
+  #app { height: 100%; box-sizing: border-box; padding-block: 0;
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  #inner { position: relative; width: 100%; height: 100%; }
+  #stage { position: absolute; background: #000; box-shadow: 0 0 0 1px var(--line), 0 0 0 4px var(--bezel), 0 10px 40px rgba(0,0,0,.6), 0 0 60px rgba(255,153,51,.06); }
+  body.overlay #stage { box-shadow: none; }                 /* sideways on a phone the picture runs to the edges */
+  #screen { display: block; width: 100%; height: 100%; image-rendering: crisp-edges; image-rendering: pixelated; touch-action: none; outline: none; }
+  /* Scanlines: one soft line every --sl (a whole number of game pixels, never finer than 2 px). On by default with a
+     mouse and keyboard, off on touch screens; the pause menu switches them. */
+  #stage::after { content: ""; position: absolute; inset: 0; pointer-events: none; display: none; mix-blend-mode: multiply;
+    background: repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0, rgba(0,0,0,0) calc(var(--sl, 3px) * .6), rgba(0,0,0,.09) var(--sl, 3px)); }
+  body.scan #stage::after { display: block; }
+  #legend { position: absolute; left: 0; right: 0; bottom: 4px; text-align: center; font: 9px/1.7 var(--pixel); color: var(--dim); letter-spacing: .04em; }
+  #legend b { color: var(--text); font-weight: normal; }
+  #legend .s { color: var(--saffron); }
+  #legend .w { color: var(--water); }
+  body.is-touch #legend { display: none; }
+
+  /* Touch controls. The layout code sizes and places them; only the pad's zone and the buttons take touches, so taps
+     anywhere else reach the picture. Sideways they lie over the picture, so they are see-through with a dark core. */
+  #touch { position: absolute; display: none; touch-action: none; pointer-events: none; z-index: 3; }
+  body.is-touch #touch { display: block; }
+  body.overlay.m-menu #touch { display: none; }             /* sideways, menus are worked by tapping them */
+  #padzone, #tbtns { position: absolute; touch-action: none; pointer-events: auto; }
+  #tbtns::before { content: ""; position: absolute; inset: calc(var(--b) * -.2) calc(var(--ex-r, 0px) * -1) calc(var(--ex-b, 0px) * -1) calc(var(--b) * -.2); }   /* touches just off a button still count */
+  #dpad { position: absolute; border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.12) 0 16%, rgba(255,255,255,.05) 17% 100%);
+    box-shadow: inset 0 0 0 2px rgba(255,255,255,.18); }
+  #dpad i { position: absolute; width: 0; height: 0; border: solid transparent; opacity: .6; }
+  #dpad .u { left: 50%; top: 8%; transform: translateX(-50%); border-width: 0 calc(var(--d) * .075) calc(var(--d) * .1); border-bottom-color: #fff; }
+  #dpad .d { left: 50%; bottom: 8%; transform: translateX(-50%); border-width: calc(var(--d) * .1) calc(var(--d) * .075) 0; border-top-color: #fff; }
+  #dpad .l { top: 50%; left: 8%; transform: translateY(-50%); border-width: calc(var(--d) * .095) calc(var(--d) * .125) calc(var(--d) * .095) 0; border-right-color: #fff; }
+  #dpad .r { top: 50%; right: 8%; transform: translateY(-50%); border-width: calc(var(--d) * .095) 0 calc(var(--d) * .095) calc(var(--d) * .125); border-left-color: #fff; }
+  #dpad.on-up .u { border-bottom-color: var(--saffron); opacity: 1; }
+  #dpad.on-down .d { border-top-color: var(--saffron); opacity: 1; }
+  #dpad.on-left .l { border-right-color: var(--saffron); opacity: 1; }
+  #dpad.on-right .r { border-left-color: var(--saffron); opacity: 1; }
+  #tbtns [data-a] { position: absolute; border-radius: 50%; display: grid; place-items: center; box-sizing: border-box;
+    font: 11px/1 var(--pixel); color: #fff; letter-spacing: .02em; text-shadow: 0 1px 0 rgba(0,0,0,.75);
+    background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 2px rgba(255,255,255,.2), 0 3px 0 rgba(0,0,0,.35); }
+  #tbtns [data-a].on { background: rgba(255,153,51,.4); box-shadow: inset 0 0 0 2px var(--saffron); }
+  #tbtns .jump { width: calc(var(--b) * 1.12); height: calc(var(--b) * 1.12); right: 0; top: calc(var(--b) * .1); font-size: 12px; }
+  #tbtns .fire { width: calc(var(--b) * 1.08); height: calc(var(--b) * 1.08); left: 0; bottom: 0; color: #e2f6ff;
+    background: rgba(90,200,255,.12); box-shadow: inset 0 0 0 2px rgba(90,200,255,.45), 0 3px 0 rgba(0,0,0,.35); }
+  #tbtns .fire.on { background: rgba(90,200,255,.42); box-shadow: inset 0 0 0 2px var(--water); }
+  /* ENTER shows only while Dave stands at a door he can use */
+  /* It sits beside JUMP and above FIRE, which is below the floor Dave stands on, so it never covers an enemy on his floor. */
+  #tbtns .enter { display: none; left: 0; top: calc(var(--b) * .1); width: calc(var(--b) * 1.06); height: calc(var(--b) * .62); border-radius: 999px;
+    color: #2a1602; text-shadow: none; background: #ffd23f; box-shadow: inset 0 0 0 2px #fff3b0, 0 3px 0 rgba(0,0,0,.45); }
+  body.at-door.m-play #tbtns .enter { display: grid; animation: enter-pulse .8s ease-in-out infinite alternate; }
+  #tbtns .enter.on { background: #fff3b0; }
+  @keyframes enter-pulse { from { box-shadow: inset 0 0 0 2px #fff3b0, 0 3px 0 rgba(0,0,0,.45), 0 0 0 0 rgba(255,210,63,.55); } to { box-shadow: inset 0 0 0 2px #fff3b0, 0 3px 0 rgba(0,0,0,.45), 0 0 0 9px rgba(255,210,63,0); } }
+  /* on menus JUMP is the OK button and FIRE has no job */
+  #tbtns .jump .ln { display: none; }
+  body.m-menu #tbtns .jump .lp, body.m-name #tbtns .jump .lp { display: none; }
+  body.m-menu #tbtns .jump .ln, body.m-name #tbtns .jump .ln { display: inline; }
+  body.m-menu #tbtns .fire, body.m-name #tbtns .fire { display: none; }
+  /* Sideways the controls lie over the picture, and the picture may be a white floor (Palika's checkerboard). So each
+     button is a dark disc with a thick ring and a ringed label, the pad's arrows are edged in black, and a pressed
+     button fills with its colour and turns its label dark (pass 8, SCR-4). No transforms: the touch code reads these
+     boxes, and a button that shrank under a thumb would slip out from under it. */
+  body.overlay #dpad { background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.3) 0 16%, rgba(10,6,18,.5) 17% 100%); box-shadow: inset 0 0 0 3px rgba(255,255,255,.78), 0 0 0 2px rgba(0,0,0,.4); }
+  body.overlay #dpad i { opacity: 1; filter: drop-shadow(0 0 1px #000) drop-shadow(0 1px 0 rgba(0,0,0,.8)); }
+  body.overlay #tbtns [data-a] { text-shadow: 0 2px 0 #000, 0 0 4px #000, 0 0 2px #000; }
+  body.overlay #tbtns .jump { font-size: 15px; background: rgba(10,6,18,.62); box-shadow: inset 0 0 0 4px rgba(255,255,255,.9), 0 0 0 2px rgba(0,0,0,.45); }
+  body.overlay #tbtns .fire { font-size: 15px; background: rgba(6,28,46,.66); box-shadow: inset 0 0 0 4px rgba(120,214,255,.96), 0 0 0 2px rgba(0,0,0,.45); }
+  body.overlay #tbtns .jump.on { color: #2a1602; text-shadow: none; background: rgba(255,153,51,.92); box-shadow: inset 0 0 0 4px #fff, 0 0 0 2px rgba(0,0,0,.45), 0 0 14px 2px rgba(255,153,51,.6); }
+  body.overlay #tbtns .fire.on { color: #04263a; text-shadow: none; background: rgba(90,200,255,.94); box-shadow: inset 0 0 0 4px #fff, 0 0 0 2px rgba(0,0,0,.45), 0 0 14px 2px rgba(90,200,255,.6); }
+  body.overlay #tbtns .enter { text-shadow: none; }
+  #hint { position: absolute; text-align: center; font: 8px/1.9 var(--pixel); color: var(--dim); letter-spacing: .05em; pointer-events: none; }
+
+  /* Pause, sound, full screen. 44 px on touch; during play on touch only pause stays. */
+  #sys { position: absolute; display: flex; gap: 8px; z-index: 5; }
+  #sys button { appearance: none; border: 0; border-radius: 6px; width: 34px; height: 30px; padding: 0; cursor: pointer; display: grid; place-items: center; touch-action: manipulation;
+    background: rgba(255,255,255,.07); color: var(--text); box-shadow: inset 0 0 0 1px rgba(255,255,255,.16); }
+  #sys svg { width: 16px; height: 16px; display: block; fill: currentColor; stroke: currentColor; stroke-width: 0; }
+  #sys svg .ln { fill: none; stroke-width: 1.7; stroke-linecap: square; }
+  #sys button:hover { background: rgba(255,255,255,.14); }
+  #sys button:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; }
+  body:not(.is-touch) #sys { opacity: .75; }
+  body.is-touch #sys button { width: 44px; height: 44px; border-radius: 10px; background: rgba(12,8,22,.5); box-shadow: inset 0 0 0 2px rgba(255,255,255,.45); color: #fff; }
+  body.is-touch #sys svg { width: 20px; height: 20px; }
+  body.is-touch #b-mute, body.is-touch.m-play #b-full { display: none; }      /* one button in the corner on touch: pause in play, full screen elsewhere. The menus have the sound switch. */
+  body.is-touch.m-menu #b-pause, body.is-touch.m-name #b-pause { display: none; }       /* nothing to pause on a menu */
+  body.muted #b-mute .wave, body:not(.muted) #b-mute .cross { display: none; }
+  [hidden] { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { body.scan #stage::after { display: none; } body.at-door.m-play #tbtns .enter { animation: none; } }
+</style>
+<div id="app"><div id="inner">
+  <div id="stage"><canvas id="screen" width="640" height="360" tabindex="0" aria-label="Dangerous Delhi Dave game screen"></canvas></div>
+  <div id="sys">
+    <button id="b-pause" type="button" aria-label="Pause"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="4" height="12"/><rect x="9" y="2" width="4" height="12"/></svg></button>
+    <button id="b-mute" type="button" aria-label="Sound on or off"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 6h3l4-3v10l-4-3H1z"/><path class="ln wave" d="M10.5 5.6c1.3 1.3 1.3 3.5 0 4.8M12.6 3.6c2.4 2.4 2.4 6.4 0 8.8"/><path class="ln cross" d="M11 6l4 4M15 6l-4 4"/></svg></button>
+    <button id="b-full" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="ln" d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4"/></svg></button>
+  </div>
+  <div id="touch" aria-hidden="true">
+    <div id="padzone"><div id="dpad"><i class="u"></i><i class="d"></i><i class="l"></i><i class="r"></i></div></div>
+    <div id="tbtns">
+      <div class="enter" data-a="up">ENTER</div>
+      <div class="fire" data-a="fire">FIRE</div>
+      <div class="jump" data-a="jump confirm"><span class="lp">JUMP</span><span class="ln">OK</span></div>
+    </div>
+  </div>
+  <div id="hint" hidden>TURN YOUR PHONE SIDEWAYS<br>FOR A BIGGER SCREEN</div>
+  <div id="legend"><b>&larr; &rarr;</b> MOVE &nbsp; <b>SPACE</b>/<b>Z</b> JUMP (HOLD = HIGHER) &nbsp; <b class="w">X</b> SQUIRT &nbsp; <b>&uarr;&darr;</b> AIM &nbsp; <b>&uarr;</b> DOOR &nbsp; <span class="s">P</span> PAUSE &nbsp; <span class="s">M</span> SOUND</div>
+</div></div>
+<script>
+/*__SCRIPTS__*/
+</script>

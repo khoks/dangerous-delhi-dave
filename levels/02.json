@@ -1,0 +1,101 @@
+{
+ "id": 2,
+ "par": 125,
+ "dark": 0.4,
+ "name": "CONNAUGHT PLACE",
+ "station": "RAJIV CHOWK",
+ "backdrop": "cp",
+ "tip": "DOWN THE ESCALATOR INTO PALIKA BAZAAR",
+ "legend": {
+  "#": "cpfloor",
+  "|": "cpwall",
+  "%": "marble",
+  "/": "escR",
+  "\\": "escL",
+  "_": "cpwall",
+  "-": "awning",
+  "H": "shutter",
+  "g": "lawn",
+  "F": "found"
+ },
+ "bgLegend": {
+  "a": "cparcade",
+  "c": "cpcol",
+  "C": "cpcap",
+  "p": "pbwall",
+  "n": "neon",
+  "f": "lamp",
+  "h": "hedge"
+ },
+ "props": [
+  [
+   "scooter",
+   27,
+   10
+  ],
+  [
+   "palm",
+   9,
+   10
+  ],
+  [
+   "palm",
+   20,
+   10
+  ],
+  [
+   "chai",
+   57,
+   19
+  ],
+  [
+   "pigeons",
+   48,
+   10
+  ],
+  [
+   "crate",
+   53,
+   19
+  ],
+  [
+   "crate",
+   74,
+   19
+  ],
+  [
+   "crate",
+   88,
+   10
+  ],
+  [
+   "matka",
+   66,
+   7
+  ],
+  [
+   "nal",
+   51,
+   10
+  ],
+  [
+   "nal",
+   76,
+   10
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "tip",
+  "legend",
+  "bgLegend",
+  "map",
+  "bgmap",
+  "props"
+ ]
+}

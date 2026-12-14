@@ -1,0 +1,98 @@
+{
+ "id": 3,
+ "par": 95,
+ "dark": 0.5,
+ "name": "AGRASEN KI BAOLI",
+ "station": "BARAKHAMBA ROAD",
+ "backdrop": "baoli",
+ "tip": "DON'T TOUCH THE BLACK WATER!",
+ "legend": {
+  "#": "baoli",
+  "|": "baoli",
+  "/": "bstepR",
+  "\\": "bstepL",
+  "_": "baoli",
+  "-": "sledge",
+  "~": "water"
+ },
+ "bgLegend": {
+  "b": "baolibg",
+  "A": "barch",
+  "q": "pigeons",
+  "B": "baolibg",
+  "p": "baolitop"
+ },
+ "props": [
+  [
+   "piao",
+   43,
+   20
+  ],
+  [
+   "pigeons",
+   22,
+   8
+  ],
+  [
+   "pigeons",
+   30,
+   12
+  ],
+  [
+   "pigeons",
+   64,
+   6
+  ],
+  [
+   "matka",
+   19,
+   8
+  ],
+  [
+   "matka",
+   27,
+   12
+  ],
+  [
+   "matka",
+   62,
+   16
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "tip",
+  "legend",
+  "bgLegend",
+  "map",
+  "bgmap",
+  "props"
+ ],
+ "waves": [
+  {
+   "zone": [
+    44,
+    19,
+    50,
+    20
+   ],
+   "kind": "L",
+   "n": 12,
+   "pair": 2,
+   "every": 90,
+   "first": 45,
+   "from": [
+    50,
+    20
+   ],
+   "dir": -1,
+   "pts": 500,
+   "name": "FOAM FROM THE BLACK WATER! THE PIAO FILLS YOUR TANK"
+  }
+ ]
+}

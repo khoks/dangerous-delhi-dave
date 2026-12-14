@@ -1,0 +1,58 @@
+{
+ "id": 7,
+ "par": 110,
+ "dark": 0.3,
+ "name": "YAMUNA & MOUNT GHAZIPUR",
+ "station": "ANAND VIHAR",
+ "backdrop": "yamuna",
+ "haze": 0.55,
+ "tip": "TOXIC FOAM KILLS. CLIMB THE GARBAGE MOUNTAIN",
+ "legend": {
+  "#": "trash",
+  "g": "ghat",
+  "p": "pipe",
+  "~": "foam",
+  "F": "fire",
+  "/": "trashR",
+  "\\": "trashL",
+  "-": "beam"
+ },
+ "bgLegend": {},
+ "props": [
+  [
+   "chai",
+   54,
+   13
+  ],
+  [
+   "matka",
+   5,
+   14
+  ],
+  [
+   "crate",
+   66,
+   9
+  ],
+  [
+   "crate",
+   82,
+   5
+  ]
+ ],
+ "_order": [
+  "id",
+  "par",
+  "dark",
+  "name",
+  "station",
+  "backdrop",
+  "haze",
+  "tip",
+  "legend",
+  "bgLegend",
+  "map",
+  "bgmap",
+  "props"
+ ]
+}

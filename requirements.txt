@@ -1,0 +1,7 @@
+# The build (build2.py) and the level tools need only the Python 3 standard library.
+# These are for the optional sound bench reader (tools/sndstat.py) and the review page builder (review2/).
+numpy
+scipy
+Pillow
+# docs generator for the GitHub Pages site
+markdown
