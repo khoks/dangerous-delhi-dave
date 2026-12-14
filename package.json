@@ -1,15 +1,17 @@
 {
-  "name": "ddd",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "dangerous-delhi-dave",
+  "version": "18.0.0",
+  "private": true,
+  "description": "Dangerous Delhi Dave: a one-page HTML platform game set in Delhi.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "python3 build2.py",
+    "test": "node test2/harness.js test2/smoke.js test2/water.js test2/fair.js test2/boss.js test2/aim.js test2/flow.js test2/layout.js test2/sound.js test2/reach.js test2/smog.js test2/creatures.js test2/lessons.js test2/runs.js test2/screen.js test2/music.js test2/city.js",
+    "test:quick": "node test2/harness.js test2/smoke.js test2/water.js test2/fair.js test2/boss.js test2/aim.js test2/flow.js test2/sound.js test2/smog.js test2/creatures.js test2/lessons.js",
+    "check": "npm run build && npm test",
+    "serve": "python3 -m http.server 8080 --directory dist",
+    "start": "npm run build && npm run serve"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
-    "playwright": "^1.63.0"
+    "playwright": "1.63.0"
   }
 }

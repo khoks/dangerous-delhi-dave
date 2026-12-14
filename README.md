@@ -1,5 +1,7 @@
 # Dangerous Delhi Dave
 
+[![Build and test](https://github.com/khoks/dangerous-delhi-dave/actions/workflows/ci.yml/badge.svg)](https://github.com/khoks/dangerous-delhi-dave/actions/workflows/ci.yml)
+
 A side-scrolling platform game set in Delhi, in one HTML page. Dave, armed with a Holi pichkari, squirts the
 smog out of Delhi's zombies from Chandni Chowk to India Gate, riding the Metro between stages. It follows the
 rules of the 1991 DOS game *Dangerous Dave in the Haunted Mansion*, with all-new art, levels and sound, every
@@ -40,6 +42,12 @@ You can also just open `dist/dangerous-delhi-dave.html` in a browser after a bui
 
 Without npm: `python3 build2.py` builds, and `node test2/harness.js test2/<set>.js` runs a set once
 `playwright@1.63.0` is installed.
+
+### Continuous integration
+
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push and pull request, and again every night
+(03:00 IST). It checks that `docs/plan.md`, `todo.md` and `analysis.md` still match `review2/` data, builds the page,
+installs Chromium and runs all 608 checks. The built page is kept as a download on each run.
 
 ## What is where
 
