@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dangerous Delhi Dave: flyer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- One A4 page. Print it from the browser (no margins, background graphics on), or use assets/art/flyer.png.
+     tools/site_art.js shoots this page to that PNG. The QR code (assets/art/qr.png) points at the Pages site. -->
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #2a2340; }
+  body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #f4f1ff; }
+  .page { width: 794px; height: 1123px; margin: 0 auto; position: relative; overflow: hidden;
+    background: linear-gradient(180deg, #06051a 0, #1a1040 32%, #3d1a4a 62%, #8a3a3a 86%, #e07a3a 100%); }
+  .pixel { image-rendering: pixelated; }
+  .tri { height: 10px; background: linear-gradient(180deg, #ff9933 0 33%, #fff 33% 66%, #138808 66%); }
+  .logo { display: block; width: 700px; margin: 20px auto 0; }
+  .sub { text-align: center; font: 800 26px/1 ui-monospace, Menlo, Consolas, monospace; letter-spacing: 4px; color: #ffe9c0; margin: 6px 0 0; text-shadow: 2px 2px 0 #000; }
+  .pitch { display: grid; grid-template-columns: 160px 1fr; gap: 22px; padding: 16px 48px 0; align-items: center; }
+  .pitch img { width: 160px; }
+  .pitch p { margin: 0 0 8px; font-size: 16px; }
+  .pitch b { color: #ffd23f; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px 84px 0; }
+  .shot { position: relative; border: 3px solid #05030a; border-radius: 4px; overflow: hidden; background: #000; }
+  .shot img { display: block; width: 100%; }
+  .shot span { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 8px; background: rgba(6,5,26,.85);
+    font: 800 12px/1.2 ui-monospace, Menlo, Consolas, monospace; letter-spacing: 1px; color: #ffd23f; text-transform: uppercase; }
+  .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 26px; padding: 14px 48px 0; margin: 0; list-style: none; }
+  .feat li { padding-left: 22px; position: relative; font-size: 14px; }
+  .feat li::before { content: ""; position: absolute; left: 2px; top: 6px; width: 10px; height: 10px; background: #ff9933; box-shadow: 0 4px 0 #138808; }
+  .foot { position: absolute; left: 0; right: 0; bottom: 10px; display: grid; grid-template-columns: 1fr 128px; gap: 20px;
+    align-items: center; padding: 12px 48px; background: rgba(6,5,26,.88); border-top: 3px solid #ff9933; }
+  .foot .play { font: 900 34px/1 ui-monospace, Menlo, Consolas, monospace; color: #ffd23f; letter-spacing: 2px; text-shadow: 3px 3px 0 #8a3a00; }
+  .foot .url { font: 700 17px/1.4 ui-monospace, Menlo, Consolas, monospace; color: #fff; margin-top: 8px; }
+  .foot .small { font-size: 12px; color: #c8b8e0; margin-top: 6px; }
+  .foot img { width: 128px; border: 4px solid #fff; border-radius: 4px; }
+  .bottom { position: absolute; left: 0; right: 0; bottom: 0; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="tri"></div>
+  <img class="logo pixel" src="assets/art/logo.png" alt="Dangerous Delhi Dave">
+  <p class="sub">IN KULHAD KI KHOJ</p>
+  <div class="pitch">
+    <img class="pixel" src="assets/art/hero-card.png" alt="Dilli Hero card: Dave">
+    <div>
+      <p><b>Diwali week. AQI 999.</b> The Smog Rakshas has turned Dilliwalas into smog zombies.</p>
+      <p>Dave grabs an old <b>Holi pichkari</b> and goes market to market, Metro station to Metro station, squirting the
+        smog out of people and back into ordinary uncles and aunties who wonder what just happened.</p>
+      <p>Find the <b>Golden Kulhads</b>. Ride the <b>Delhi Metro</b>. Clear the air at <b>India Gate</b>.</p>
+    </div>
+  </div>
+  <div class="shots">
+    <div class="shot"><img class="pixel" src="assets/art/level-1.png" alt=""><span>Purani Haveli, Chandni Chowk</span></div>
+    <div class="shot"><img class="pixel" src="assets/art/metro-map.png" alt=""><span>The Delhi Metro is the map</span></div>
+    <div class="shot"><img class="pixel" src="assets/art/boss-machhar-maharaj.png" alt=""><span>Boss: Machhar Maharaj, Lodhi</span></div>
+    <div class="shot"><img class="pixel" src="assets/art/boss-smog-rakshas.png" alt=""><span>Boss: Smog Rakshas, India Gate</span></div>
+  </div>
+  <ul class="feat">
+    <li>8 levels in real Delhi places, from Chandni Chowk to Mount Ghazipur</li>
+    <li>2 bosses: the dengue king and the smog demon</li>
+    <li>Tight, fair platforming in the spirit of the 1991 DOS classic</li>
+    <li>Tokens, a bazaar, stars, postcards and an album</li>
+    <li>Delhi's sound: five themes and street sound, all made by the page</li>
+    <li>Plays on a desktop or a phone held sideways. Free, no install</li>
+  </ul>
+  <div class="foot">
+    <div>
+      <div class="play">PLAY FREE NOW</div>
+      <div class="url">khoks.github.io/dangerous-delhi-dave</div>
+      <div class="small">A Delhi tribute to the 1991 DOS game Dangerous Dave. All art, levels and sound are new. Made by Rahul with Claude.</div>
+    </div>
+    <img src="assets/art/qr.png" alt="QR code to the game">
+  </div>
+  <div class="tri bottom"></div>
+</div>
+</body>
+</html>

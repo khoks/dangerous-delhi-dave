@@ -5,3 +5,4 @@ dist/published.html
 shots/
 __pycache__/
 *.pyc
+_site/

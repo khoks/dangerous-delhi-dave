@@ -1,6 +1,11 @@
 # Dangerous Delhi Dave
 
 [![Build and test](https://github.com/khoks/dangerous-delhi-dave/actions/workflows/ci.yml/badge.svg)](https://github.com/khoks/dangerous-delhi-dave/actions/workflows/ci.yml)
+[![Publish site](https://github.com/khoks/dangerous-delhi-dave/actions/workflows/pages.yml/badge.svg)](https://github.com/khoks/dangerous-delhi-dave/actions/workflows/pages.yml)
+
+**[Play it in your browser](https://khoks.github.io/dangerous-delhi-dave/play/)** · [Website](https://khoks.github.io/dangerous-delhi-dave/) · [Docs](https://khoks.github.io/dangerous-delhi-dave/docs/) · [Banner & flyer](https://khoks.github.io/dangerous-delhi-dave/media.html)
+
+![Dangerous Delhi Dave in Kulhad ki Khoj](site/assets/art/banner.png)
 
 A side-scrolling platform game set in Delhi, in one HTML page. Dave, armed with a Holi pichkari, squirts the
 smog out of Delhi's zombies from Chandni Chowk to India Gate, riding the Metro between stages. It follows the
@@ -61,6 +66,7 @@ installs Chromium and runs all 608 checks. The built page is kept as a download 
 | `dist/v13.html` … `v17.html` | Earlier builds that some checks compare against |
 | `review2/`, `review-old/` | Builder and data for the playtest review and plan pages |
 | `docs/` | Vision, requirements, decisions, plan, todo, analysis and more: see [docs/README.md](docs/README.md) |
+| `site/`, `tools/make_site.py` | The GitHub Pages site: landing page, flyer and the art drawn from the game by `tools/site_art.js`. `npm run site` builds it into `_site/`; `.github/workflows/pages.yml` publishes it from `main`. |
 | `README.txt` | The detailed developer guide that came with the source |
 
 ## Docs
