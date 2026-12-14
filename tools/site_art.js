@@ -70,45 +70,42 @@ async function main() {
   }
 
   // pieces drawn straight with the game's own functions
-  const pieces = await page.evaluate(async (art) => {
+  const pieces = await page.evaluate(async () => {
     // the portrait the title screen shows (the game loads it the same way)
     const A = { portrait: new Image() }; A.portrait.src = DDD.PORTRAIT_URI; await A.portrait.decode(); A.portraitReady = true;
-    const load = async (b64) => { const im = new Image(); im.src = 'data:image/png;base64,' + b64; await im.decode(); return im; };
-    const boss1 = await load(art.b1), boss2 = await load(art.b2);
     const D = DDD, R = D.R2, mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); g.imageSmoothingEnabled = false; return [c, g]; };
     const out = {};
     // the logo, cut tight
     let [lc, lg] = mk(640, 92); R.drawLogo(lg, 4); out.logo = SA.png(SA.up(lc, 2));
     // the hero card from the title screen (the portrait is made from Rahul's photo; he agreed to show it)
     let [hc, hg] = mk(144, 200); R.drawHeroCard(hg, 4, 4, 40, A); out.hero = SA.png(SA.up(hc, 3));
-    // the banner (3:1) and the social card (1.9:1), at half size, then doubled so the pixels stay square
+    // the banner (3:1) and the social card (1.9:1), laid out at half size and then doubled, so every pixel of the
+    // skyline, the logo and the card stays a clean 2x2 block (nothing is scaled by an odd amount)
+    const logo = (g, cx, y) => {                       // the title logo at a smaller, whole-number size
+      D.text(g, 'DANGEROUS', cx, y, D.GRAD.gold, { align: 'center', bold: true, scale: 3, outline: '#1a0a06' });
+      const o = { bold: true, scale: 4 }, w1 = D.textW('DELHI', o), w2 = D.textW('DAVE', o), gap = 16, x0 = Math.round(cx - (w1 + gap + w2) / 2);
+      D.text(g, 'DELHI', x0, y + 27, D.GRAD.tricolor, { bold: true, scale: 4, outline: '#120806' });
+      D.text(g, 'DAVE', x0 + w1 + gap, y + 27, D.GRAD.gold, { bold: true, scale: 4, outline: '#1a0a06' });
+      return y + 27 + 32;
+    };
     const scene = (w, h, opt) => {
-      const [c, g] = mk(w, h), bg = R.titleBackdrop(), k = Math.max(w / 640, h / 360);
-      g.drawImage(bg, 0, 0, 640, 360, Math.round((w - 640 * k) / 2), h - Math.round(360 * k), Math.round(640 * k), Math.round(360 * k));
-      g.fillStyle = 'rgba(6,5,26,0.35)'; g.fillRect(0, 0, w, h);
-      const [lc2, lg2] = mk(640, 92); R.drawLogo(lg2, 4);
-      const lw = opt.logoW, lh = Math.round(92 * lw / 640); g.drawImage(lc2, opt.logoX, opt.logoY, lw, lh);
-      const lx = opt.logoX + lw / 2; let y = opt.logoY + lh + 8;
-      opt.lines.forEach(([t, col, sc]) => { D.text(g, t, lx, y, col, { align: 'center', bold: true, scale: sc, shadow: '#000000' }); y += 9 * sc + 4; });
-      // tricolour rule along the bottom
+      const [c, g] = mk(w, h), bg = R.titleBackdrop(), y0 = h - 360;
+      // the skyline at its own size; past its edges it is mirrored outwards, as the game does on a wide screen
+      g.drawImage(bg, opt.bgX, y0);
+      if (opt.bgX > 0) { g.save(); g.translate(opt.bgX, y0); g.scale(-1, 1); g.drawImage(bg, 0, 0); g.restore(); }
+      if (opt.bgX + 640 < w) { g.save(); g.translate(opt.bgX + 1280, y0); g.scale(-1, 1); g.drawImage(bg, 0, 0); g.restore(); }
+      let y = logo(g, opt.cx, opt.ty) + 6;
+      opt.lines.forEach(([t, col, sc]) => { D.text(g, t, opt.cx, y, col, { align: 'center', bold: true, scale: sc, shadow: '#000000' }); y += 9 * sc + 4; });
+      const [hc2] = mk(144, 200); R.drawHeroCard(hc2.getContext('2d'), 4, 4, 40, A); g.drawImage(hc2, opt.card[0], opt.card[1]);
       g.fillStyle = '#ff9933'; g.fillRect(0, h - 6, w, 2); g.fillStyle = '#ffffff'; g.fillRect(0, h - 4, w, 2); g.fillStyle = '#138808'; g.fillRect(0, h - 2, w, 2);
       return [c, g];
     };
-    let [bc, bg2] = scene(750, 250, { logoX: 14, logoY: 30, logoW: 400, lines: [['IN  KULHAD KI KHOJ', '#ffe9c0', 2], ['8 LEVELS  -  2 BOSSES  -  1 PICHKARI', D.GRAD.gold, 1], ['PLAY FREE IN YOUR BROWSER', '#bfe6ff', 1]] });
-    const [hc2] = mk(144, 200); R.drawHeroCard(hc2.getContext('2d'), 4, 4, 40, A);
-    bg2.drawImage(hc2, 436, 22, 144, 200);
-    // the two bosses, framed like the hero card, with their names in the game's font
-    [[boss1, 'MACHHAR MAHARAJ', 28], [boss2, 'SMOG RAKSHAS', 128]].forEach(([im, name, y0]) => {
-      bg2.fillStyle = '#05030a'; bg2.fillRect(592, y0 - 2, 148, 88);
-      bg2.imageSmoothingEnabled = true; bg2.drawImage(im, 0, 24, 640, 336, 594, y0, 144, 76); bg2.imageSmoothingEnabled = false;
-      D.text(bg2, name, 666, y0 + 78, '#ffffff', { align: 'center', bold: true, scale: 1, shadow: '#000000' });
-    });
+    const [bc] = scene(750, 250, { bgX: 110, cx: 520, ty: 10, card: [14, 24], lines: [['IN  KULHAD KI KHOJ', '#ffe9c0', 2], ['8 LEVELS - 2 BOSSES - 1 PICHKARI', D.GRAD.gold, 1]] });
     out.banner = SA.png(SA.up(bc, 2));
-    let [oc, og] = scene(600, 315, { logoX: 20, logoY: 60, logoW: 360, lines: [['IN  KULHAD KI KHOJ', '#ffe9c0', 2], ['A DELHI PLATFORMER', D.GRAD.gold, 2], ['PLAY FREE IN YOUR BROWSER', '#bfe6ff', 1]] });
-    og.drawImage(hc2, 410, 40, 172, 239);
+    const [oc] = scene(600, 315, { bgX: -40, cx: 384, ty: 22, card: [18, 40], lines: [['IN  KULHAD KI KHOJ', '#ffe9c0', 2], ['A DELHI PLATFORMER', D.GRAD.gold, 2], ['PLAY FREE IN YOUR BROWSER', '#bfe6ff', 1]] });
     out.social = SA.png(SA.up(oc, 2));
     return out;
-  }, { b1: fs.readFileSync(path.join(OUT, 'boss-machhar-maharaj.png')).toString('base64'), b2: fs.readFileSync(path.join(OUT, 'boss-smog-rakshas.png')).toString('base64') });
+  });
   save('logo', pieces.logo); save('hero-card', pieces.hero); save('banner', pieces.banner); save('social-card', pieces.social);
 
   // the flyer: an A4 page of the site, shot once the art above is in place

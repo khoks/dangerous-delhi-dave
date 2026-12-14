@@ -929,29 +929,166 @@
   }
   R.sky = sky;
   var titleBg = null;
+  // The title skyline (redrawn in pass 10b): Delhi at dusk in four layers. Far back, through the haze, the towers of the
+  // new city and the Lotus Temple; then the monuments, lit from the sun behind India Gate (Jama Masjid, Qutub Minar,
+  // Humayun's Tomb, India Gate, the Red Fort's Lahori Gate); then the Metro on its viaduct; and in front the rooftops of
+  // Old Delhi with their water tanks, dish antennas, wires and pigeons. The kites stay where they were.
   R.titleBackdrop = function () {
     if (titleBg) return titleBg;
     titleBg = D.makeCanvas(640, 360);
-    var g = D.ctx(titleBg), rnd = D.rng(7), ell = RG.ell;
-    sky(g, 640, 360, [[0, '#06051a'], [0.3, '#1a1040'], [0.55, '#3d1a4a'], [0.75, '#8a3a3a'], [0.9, '#e07a3a'], [1, '#ffb05a']]);
-    for (var i = 0; i < 110; i++) { g.fillStyle = ['#3a3560', '#6a66a0', '#a8a4d8'][i % 3]; g.fillRect(Math.floor(rnd() * 640), Math.floor(rnd() * 170), 1 + (i % 7 === 0), 1); }
-    ell(g, 430, 318, 60, 60, '#ff9a4a'); ell(g, 430, 318, 50, 50, '#ffc070');
-    for (var y = 270; y < 346; y += 7) { g.fillStyle = 'rgba(120,50,70,0.35)'; g.fillRect(0, y, 640, 3); }
-    var sil = '#140a20', sil2 = '#24123a';
-    for (var x = 0; x < 640; x += 16 + Math.floor(rnd() * 14)) { var h = 30 + Math.floor(rnd() * 70); if (x > 360 && x < 500) h = 14 + Math.floor(rnd() * 14); g.fillStyle = sil2; g.fillRect(x, 334 - h, 14, h); for (var wy = 334 - h + 5; wy < 330; wy += 7) if (rnd() < 0.3) { g.fillStyle = '#5a3a5a'; g.fillRect(x + 4, wy, 2, 2); } }
-    var qx = 214, qb = 340;
-    for (var s = 0; s < 148; s++) { var w = Math.round(24 - s * 0.09); g.fillStyle = sil; g.fillRect(qx - Math.floor(w / 2), qb - s, w, 1); }
-    [34, 68, 98, 124].forEach(function (b) { g.fillStyle = sil; g.fillRect(qx - 16 + Math.round(b * 0.05), qb - b, 32 - Math.round(b * 0.1), 4); });
-    g.fillStyle = sil; g.fillRect(qx - 4, qb - 160, 8, 12); g.fillRect(qx - 2, qb - 166, 4, 6);
-    var ix = 430, ib = 340;
-    g.fillStyle = sil; g.fillRect(ix - 40, ib - 88, 80, 88); g.fillStyle = '#2e1830'; g.fillRect(ix - 16, ib - 60, 32, 60); ell(g, ix, ib - 60, 16, 16, '#2e1830');
-    g.fillStyle = sil; g.fillRect(ix - 46, ib - 96, 92, 10); g.fillRect(ix - 32, ib - 108, 64, 12); g.fillRect(ix - 20, ib - 116, 40, 8); ell(g, ix, ib - 118, 14, 6, sil);
-    g.fillStyle = '#1c0f2a'; g.fillRect(0, 306, 640, 8); for (var p = 24; p < 640; p += 76) g.fillRect(p, 314, 10, 36);
-    g.fillStyle = '#2a1f3a'; g.fillRect(476, 286, 164, 20); for (var wx = 484; wx < 636; wx += 16) { g.fillStyle = '#ffd88a'; g.fillRect(wx, 292, 10, 6); } g.fillStyle = '#ffcc00'; g.fillRect(476, 302, 164, 2);
-    for (x = 0; x < 640; x += 28 + Math.floor(rnd() * 24)) { var hh = 10 + Math.floor(rnd() * 16); g.fillStyle = '#0c0614'; g.fillRect(x, 360 - hh, 32, hh); }
-    g.fillStyle = '#0c0614'; g.fillRect(0, 346, 640, 14);
+    var g = D.ctx(titleBg), rnd = D.rng(7), ell = RG.ell, poly = RG.poly;
+    var F = function (x, y, w, h, c) { g.fillStyle = c; g.fillRect(x, y, w, h); };
+    var SUNX = 430, SUNY = 300;
+    sky(g, 640, 360, [[0, '#06051a'], [0.3, '#1a1040'], [0.55, '#3d1a4a'], [0.72, '#8a3a3a'], [0.84, '#e07a3a'], [1, '#ffb05a']]);
+    for (var i = 0; i < 140; i++) { var sy = Math.floor(rnd() * 180); g.fillStyle = ['#3a3560', '#6a66a0', '#a8a4d8', '#d8d4ff'][i % 4]; g.fillRect(Math.floor(rnd() * 640), sy, 1 + (i % 9 === 0), 1); }
+    // the sun, low and big behind India Gate, banded as it sinks into the smog
+    ell(g, SUNX, SUNY, 74, 74, 'rgba(255,150,80,0.16)'); ell(g, SUNX, SUNY, 62, 62, '#ff8a3a'); ell(g, SUNX, SUNY, 54, 54, '#ffa850'); ell(g, SUNX, SUNY, 44, 44, '#ffc472');
+    for (var by = 262, k = 1; by < 330; by += 6 + Math.floor(k / 2), k++) F(SUNX - 80, by, 160, Math.min(4, 1 + Math.floor(k / 3)), 'rgba(170,60,80,0.45)');
+    // smog: long soft bands of haze over the horizon
+    [[214, 0.10, 12], [236, 0.12, 10], [252, 0.10, 14], [270, 0.08, 18]].forEach(function (h) {
+      for (var x = 0; x < 680; x += 50) { var w = 50 + Math.floor(rnd() * 70); ell(g, x, h[0] + Math.floor(rnd() * 6), w, h[2] / 3, 'rgba(255,190,150,' + (h[1] * 0.7).toFixed(3) + ')'); }
+    });
+
+    // ---- far: the new city and the Lotus Temple, pale in the haze ----
+    var far = '#6a3050', far2 = '#5a2848', fwin = 'rgba(255,200,140,0.55)';
+    var tower = function (x, w, h, col, base) {
+      F(x, base - h, w, h, col); F(x + 1, base - h - 2, w - 2, 2, col);
+      if (h > 50 && w > 9) { F(x + Math.floor(w / 2), base - h - 8, 1, 6, col); }       // a mast
+      for (var wy = base - h + 4; wy < base - 4; wy += 4) for (var wx = x + 2; wx < x + w - 2; wx += 3) if (rnd() < 0.18) F(wx, wy, 1, 2, fwin);
+    };
+    for (var x = 0; x < 640; x += 8 + Math.floor(rnd() * 12)) {
+      if (x > 300 && x < 390) continue;                                       // a clear patch for the Lotus Temple
+      var hh = 26 + Math.floor(rnd() * 46); if (x > 380 && x < 480) hh = 10 + Math.floor(rnd() * 16);
+      tower(x, 8 + Math.floor(rnd() * 10), hh, rnd() < 0.5 ? far : far2, 300);
+    }
+    // Lotus Temple: three rings of white-ish petals on a terrace
+    var LX = 344, LB = 300, petal = function (cx, w, h, col) { poly(g, [[cx - w / 2, LB], [cx - w / 2 + 1, LB - h * 0.55], [cx, LB - h], [cx + w / 2 - 1, LB - h * 0.55], [cx + w / 2, LB]], col); };
+    F(LX - 44, LB - 3, 88, 3, '#7a3a58');
+    [-30, 30].forEach(function (o) { petal(LX + o, 22, 16, '#a85a70'); });
+    [-19, 19].forEach(function (o) { petal(LX + o, 24, 24, '#b86a7c'); });
+    [-9, 9].forEach(function (o) { petal(LX + o, 20, 30, '#c87a88'); });
+    petal(LX, 18, 34, '#d88c94'); F(LX, LB - 33, 1, 30, '#b06878');
+
+    // ---- the monuments, rim-lit by the sun ----
+    var M = '#2c1434', Md = '#22102c', Ml = '#4a2240', rim = '#c8603a', win = '#ffb85a';
+    // Jama Masjid: a raised court, the great arch, three striped onion domes, two minarets
+    var JX = 96, JB = 312;
+    F(JX - 64, JB - 22, 128, 22, M); for (var a = JX - 60; a < JX + 60; a += 10) { F(a + 2, JB - 16, 6, 12, Md); ell(g, a + 5, JB - 16, 3, 3, Md); }
+    F(JX - 24, JB - 46, 48, 26, M); F(JX - 12, JB - 40, 24, 22, Md); ell(g, JX, JB - 40, 12, 9, Md); F(JX - 26, JB - 48, 52, 3, Ml);
+    var onion = function (cx, base, r, h) {
+      ell(g, cx, base - r, r, r, M);
+      poly(g, [[cx - r * 0.8, base - r * 1.4], [cx, base - h], [cx + r * 0.8, base - r * 1.4]], M);
+      for (var s = -r + 2; s < r - 1; s += 3) F(cx + s, base - r * 1.7, 1, r * 1.6, Md);   // the white-and-red marble stripes
+      F(cx, base - h - 5, 1, 6, M); F(cx - 1, base - h - 3, 3, 1, M);
+      F(cx + Math.round(r * 0.55), base - r * 1.5, 1, r * 1.2, rim);                        // the sun on its right side
+    };
+    onion(JX, JB - 46, 14, 40); onion(JX - 34, JB - 22, 10, 28); onion(JX + 34, JB - 22, 10, 28);
+    var minar = function (cx, base, h, w) {
+      for (var y = 0; y < h; y++) { var ww = Math.max(3, Math.round(w - y * 2.5 / h)); F(cx - Math.floor(ww / 2), base - y, ww, 1, M); }
+      for (var b = 0.35; b < 1; b += 0.3) { F(cx - w / 2 - 2, base - Math.round(h * b), w + 4, 2, Ml); }
+      chhatri(cx, base - h, w + 2);
+      F(cx + Math.floor(w / 2) - 1, base - h, 1, h, rim);
+    };
+    var chhatri = function (cx, base, w) {
+      F(cx - w / 2 - 1, base - 1, w + 2, 2, M); F(cx - w / 2, base - 6, 1, 5, M); F(cx + w / 2 - 1, base - 6, 1, 5, M);
+      F(cx - w / 2 - 1, base - 7, w + 2, 2, M); ell(g, cx, base - 9, w / 2, 3, M); F(cx, base - 14, 1, 3, M);
+    };
+    minar(JX - 58, JB - 20, 70, 6); minar(JX + 58, JB - 20, 70, 6);
+
+    // Qutub Minar: five fluted storeys, each with its balcony, narrowing as it climbs
+    var qx = 214, qb = 336, qh = 178, Q = '#3a1838', Qd = '#2a1230', Ql = '#5a2a44';
+    for (var y = 0; y < qh; y++) {
+      var w = Math.round(26 - y * 0.1), x0 = qx - Math.floor(w / 2);
+      F(x0, qb - y, w, 1, Q);
+      for (var fl = x0 + 1; fl < x0 + w - 1; fl += 3) F(fl, qb - y, 1, 1, (y > 140) ? Ql : Qd);   // the flutes
+      F(x0 + w - 2, qb - y, 2, 1, (y % 6 < 3) ? rim : '#a84a34');
+    }
+    [40, 76, 106, 132, 154].forEach(function (b) {
+      var w = Math.round(26 - b * 0.1) + 6; F(qx - Math.floor(w / 2), qb - b - 1, w, 3, Ql); F(qx - Math.floor(w / 2), qb - b + 2, w, 1, Qd);
+      for (var s = qx - Math.floor(w / 2) + 1; s < qx + w / 2 - 1; s += 3) F(s, qb - b + 3, 1, 2, Qd);     // the brackets under it
+      for (var s2 = qx - Math.floor(w / 2); s2 < qx + w / 2; s2 += 2) F(s2, qb - b - 3, 1, 2, Ql);           // its railing
+    });
+    F(qx - 6, qb - qh - 6, 12, 6, Q); ell(g, qx, qb - qh - 8, 6, 4, Q); F(qx, qb - qh - 15, 1, 6, Q);
+
+    // Humayun's Tomb: arched plinth, the double dome on its drum, chhatris at the corners
+    var HX = 284, HB = 318;
+    F(HX - 46, HB - 14, 92, 14, M); for (var a2 = HX - 42; a2 < HX + 40; a2 += 9) { F(a2 + 2, HB - 11, 5, 9, Md); ell(g, a2 + 4.5, HB - 11, 2.5, 2.5, Md); }
+    F(HX - 32, HB - 36, 64, 22, M); F(HX - 8, HB - 34, 16, 20, Md); ell(g, HX, HB - 34, 8, 6, Md);
+    [-22, 22].forEach(function (o) { F(HX + o - 4, HB - 30, 8, 14, Md); ell(g, HX + o, HB - 30, 4, 3, Md); });
+    F(HX - 16, HB - 46, 32, 10, M); ell(g, HX, HB - 56, 19, 17, M); F(HX, HB - 80, 1, 8, M); F(HX - 1, HB - 76, 3, 1, M);
+    F(HX + 12, HB - 66, 1, 14, rim); [-28, 28].forEach(function (o) { chhatri(HX + o, HB - 36, 8); });
+
+    // India Gate: the arch, its cornices, the bowl on top; the sun shows through the arch
+    var ix = 430, ib = 332, IG = '#2e1630', IGd = '#24102a';
+    F(ix - 40, ib - 92, 80, 92, IG);
+    F(ix - 16, ib - 64, 32, 64, '#ff9a4a'); ell(g, ix, ib - 64, 16, 16, '#ff9a4a');          // sunlight through the arch
+    F(ix - 14, ib - 64, 28, 64, '#ffb860'); ell(g, ix, ib - 64, 14, 14, '#ffb860');
+    for (var sb = ib - 60; sb < ib; sb += 6) F(ix - 16, sb, 32, 2, 'rgba(170,60,80,0.45)');
+    F(ix - 40, ib - 70, 6, 2, IGd); F(ix + 34, ib - 70, 6, 2, IGd);
+    for (var r1 = 0; r1 < 4; r1++) F(ix - 36 + r1 * 22, ib - 40, 6, 30, IGd);                // the side bays
+    F(ix - 44, ib - 98, 88, 7, IG); F(ix - 44, ib - 91, 88, 1, IGd);
+    F(ix - 30, ib - 96, 60, 3, '#4a2440');                                                   // INDIA inscription band
+    F(ix - 34, ib - 108, 68, 10, IG); F(ix - 24, ib - 116, 48, 8, IG); F(ix - 16, ib - 121, 32, 5, IG);
+    ell(g, ix, ib - 123, 14, 4, IG); F(ix - 10, ib - 127, 20, 3, IG);
+    F(ix - 40, ib - 92, 1, 92, rim); F(ix + 39, ib - 92, 1, 92, '#a84a34');
+
+    // the Red Fort's Lahori Gate: sandstone walls with merlons, two octagonal towers, a row of little domes
+    var RX = 574, RB = 306, RF = '#3a1424', RFd = '#2c0e1c', RFl = '#5a2030';
+    F(RX - 70, RB - 34, 140, 34, RF); for (var mx = RX - 70; mx < RX + 70; mx += 5) { F(mx, RB - 37, 3, 3, RF); }
+    F(RX - 18, RB - 52, 36, 52, RF); F(RX - 7, RB - 34, 14, 34, RFd); ell(g, RX, RB - 34, 7, 6, RFd);
+    for (var c = 0; c < 5; c++) chhatri(RX - 14 + c * 7, RB - 52, 5);
+    [-24, 24].forEach(function (o) { F(RX + o - 6, RB - 62, 12, 62, RF); F(RX + o - 6, RB - 48, 12, 1, RFl); F(RX + o - 6, RB - 30, 12, 1, RFl); chhatri(RX + o, RB - 62, 12); });
+    g.fillStyle = '#ff9933'; g.fillRect(RX, RB - 92, 1, 18); g.fillRect(RX + 1, RB - 92, 8, 2);          // the flag
+    g.fillStyle = '#ffffff'; g.fillRect(RX + 1, RB - 90, 8, 2); g.fillStyle = '#138808'; g.fillRect(RX + 1, RB - 88, 8, 2);
+    F(RX - 70, RB - 34, 1, 34, rim);
+
+    // ---- the Metro: the viaduct across the city, a Yellow Line train on the right ----
+    var VI = '#1c0f2a', VIl = '#34204a';
+    F(0, 304, 640, 7, VI); F(0, 304, 640, 1, VIl); F(0, 311, 640, 2, '#140a20');
+    for (var p = 24; p < 640; p += 76) { F(p, 313, 10, 40, VI); F(p - 4, 311, 18, 3, VI); F(p + 8, 313, 1, 40, VIl); }
+    var TX = 470;
+    for (var car = 0; car < 3; car++) {
+      var cx0 = TX + car * 58; F(cx0, 284, 56, 20, '#2a1f3a'); F(cx0, 284, 56, 1, '#4a3a60'); F(cx0, 300, 56, 2, '#ffcc00');
+      for (var wx = cx0 + 4; wx < cx0 + 52; wx += 8) { F(wx, 288, 6, 6, '#ffd88a'); F(wx, 288, 6, 1, '#fff0c0'); }
+      F(cx0 + 24, 288, 4, 12, '#1a1428');                                                    // a door
+      F(cx0 + 56, 288, 2, 12, '#120a1c');
+    }
+    F(TX - 4, 286, 6, 18, '#2a1f3a'); F(TX - 4, 290, 3, 5, '#ffeeaa');                    // the cab and its headlight
+    g.fillStyle = 'rgba(255,220,140,0.18)'; g.fillRect(TX - 30, 289, 26, 4);
+
+    // ---- in front: the rooftops of Old Delhi ----
+    var RO = '#120a1e', RO2 = '#0c0614', lit = '#ffb85a';
+    for (x = -6; x < 646;) {
+      var w2 = 20 + Math.floor(rnd() * 24), h2 = 22 + Math.floor(rnd() * 24), top = 360 - h2, col = rnd() < 0.5 ? RO : RO2;
+      F(x, top, w2, h2, col); F(x - 1, top - 2, w2 + 2, 2, col);                              // parapet
+      for (var pp = x; pp < x + w2; pp += 4) F(pp, top - 4, 2, 2, col);
+      if (rnd() < 0.5) { F(x + 3, top + 6, 3, 4, lit); F(x + 3, top + 6, 3, 1, '#ffe0a0'); }  // a lit window
+      if (rnd() < 0.4) F(x + w2 - 8, top + 8, 3, 4, '#ff9a4a');
+      var r = rnd();
+      if (r < 0.35) { F(x + 4, top - 12, 10, 8, col); F(x + 4, top - 13, 10, 1, '#2a1f3a'); F(x + 5, top - 14, 8, 1, col); }     // a water tank
+      else if (r < 0.6) { ell(g, x + w2 - 7, top - 8, 4, 3, '#2a1f3a'); F(x + w2 - 7, top - 6, 1, 4, col); }                      // a dish
+      else if (r < 0.8) { F(x + 6, top - 18, 1, 14, col); F(x + 2, top - 16, 9, 1, col); F(x + 3, top - 12, 7, 1, col); }        // a TV aerial
+      x += w2 + Math.floor(rnd() * 3);
+    }
+    // a little temple shikhara among the roofs, with its flag
+    var SX = 250, SB = 336;
+    poly(g, [[SX - 9, SB], [SX - 7, SB - 18], [SX - 3, SB - 28], [SX, SB - 31], [SX + 3, SB - 28], [SX + 7, SB - 18], [SX + 9, SB]], RO2);
+    F(SX, SB - 38, 1, 8, RO2); F(SX + 1, SB - 38, 6, 3, '#ff9933');
+    // wires sagging between poles, with pigeons on them
+    var poles = [8, 120, 196, 330, 456, 632];
+    poles.forEach(function (px2) { F(px2, 300, 2, 60, RO2); F(px2 - 5, 302, 12, 1, RO2); });
+    for (var q = 0; q < poles.length - 1; q++) for (var wire = 0; wire < 2; wire++) {
+      var xa = poles[q] + 1, xb = poles[q + 1] + 1, sag = 10 + wire * 6 + (q % 2) * 4;
+      for (var xx = xa; xx <= xb; xx++) { var t = (xx - xa) / (xb - xa); F(xx, Math.round(302 + wire * 3 + sag * 4 * t * (1 - t)), 1, 1, RO2); }
+      if (wire === 0 && q % 2 === 0) for (var b2 = 0; b2 < 3; b2++) { var bx = xa + 18 + b2 * 9, bt = (bx - xa) / (xb - xa), byy = Math.round(302 + sag * 4 * bt * (1 - bt)); F(bx, byy - 3, 3, 3, RO2); F(bx + 2, byy - 4, 1, 1, RO2); }
+    }
+    F(0, 352, 640, 8, RO2);
+
+    // the kites over the city, as before
     [[28, 150, '#ff3b5c'], [262, 120, '#ffd23f'], [600, 100, '#2e8bff'], [520, 240, '#22b14c']].forEach(function (k) {
       RG.poly(g, [[k[0], k[1]], [k[0] + 7, k[1] + 8], [k[0], k[1] + 16], [k[0] - 7, k[1] + 8]], k[2]);
+      RG.poly(g, [[k[0], k[1] + 2], [k[0] + 4, k[1] + 8], [k[0], k[1] + 14], [k[0] - 4, k[1] + 8]], 'rgba(255,255,255,0.22)');
+      F(k[0], k[1] + 16, 1, 4, k[2]);
       RG.limb(g, [k[0], k[1] + 16], [k[0] + 24, 340], 1, 1, 'rgba(255,255,255,0.10)', false);
     });
     return titleBg;
