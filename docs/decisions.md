@@ -26,11 +26,15 @@ chose it and Rahul has not overruled it. Newest last.
 | 19 | 14 Dec 2026 | Upgrades are bought at stalls, not found; tokens bank once per level; replays cannot farm score. | default | Otherwise Level 1 becomes a token farm. |
 | 20 | 14 Dec 2026 | Challans and the ticket gate wait for the Metro and road stages. | default | They need a gate to jump or a policeman to squirt. |
 | 21 | 14 Dec 2026 | Repository `khoks/dangerous-delhi-dave`, **public**, portrait kept. | Rahul | Free GitHub Pages needs a public repository. |
+| 22 | 14 Dec 2026 | The tally's plan keeps showing a missed kulhad and postcard. | Rahul | "keep showing". No change to the game. |
+| 23 | 14 Dec 2026 | The save should follow Rahul's Claude account between devices. | Rahul | "yes". To build: the page asks permission once, then keeps the save record with the account; the browser copy stays as a fallback. Not scheduled yet. |
+| 24 | 14 Dec 2026 | The water trickle (a drop every 1.5 s on the move) is too kind. | Rahul | "its too kind". To tune down, by how much to be set from Rahul's next recording of Version 18, which will also show whether the first boss is now too easy. |
 
 ## Open questions for Rahul
 
-- Should the tally's plan keep showing a missed kulhad and postcard, or should those two stay hidden?
-- Should the save follow Rahul's Claude account between devices? (Not built; the page would ask permission once.)
-- Are prices and the 49 starting tokens right? Nobody has played them yet.
-- Is the trickle (a drop per 1.5 s) too kind, and is the boss now too easy? Waiting on a recording.
-- Do any Hindi boards read wrong?
+- Are the bazaar prices right? Tokens start at 0 and are earned in levels: 49 in the whole game (14, 11, 4, 2,
+  7, 4, 5 and 2 in Levels 1 to 8), each banked once. A Metro ride costs 1; the wider nozzle 8, the longer jet 8,
+  the ten-drop banta belt 12, a cutting chai (one extra life this run) 5. The scripted player ends the game with
+  18 tokens. Waiting on play. (Rahul asked what this means on 14 Dec; explained in the project thread.)
+- Do any Hindi boards read wrong? Rahul will check.
+- How much should the trickle be slowed, and is the boss too easy? Waiting on Rahul's next recording.
