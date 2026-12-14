@@ -29,12 +29,9 @@ chose it and Rahul has not overruled it. Newest last.
 | 22 | 14 Dec 2026 | The tally's plan keeps showing a missed kulhad and postcard. | Rahul | "keep showing". No change to the game. |
 | 23 | 14 Dec 2026 | The save should follow Rahul's Claude account between devices. | Rahul | "yes". To build: the page asks permission once, then keeps the save record with the account; the browser copy stays as a fallback. Not scheduled yet. |
 | 24 | 14 Dec 2026 | The water trickle (a drop every 1.5 s on the move) is too kind. | Rahul | "its too kind". To tune down, by how much to be set from Rahul's next recording of Version 18, which will also show whether the first boss is now too easy. |
+| 25 | 14 Dec 2026 | Token prices stay as they are for now: a ride 1, cutting chai 5, wider nozzle 8, longer jet 8, banta belt 12. | Rahul | "prices feel right for now". Tokens start at 0; the eight levels hold 49 (14, 11, 4, 2, 7, 4, 5, 2), each banked once. Revisit after play. |
 
 ## Open questions for Rahul
 
-- Are the bazaar prices right? Tokens start at 0 and are earned in levels: 49 in the whole game (14, 11, 4, 2,
-  7, 4, 5 and 2 in Levels 1 to 8), each banked once. A Metro ride costs 1; the wider nozzle 8, the longer jet 8,
-  the ten-drop banta belt 12, a cutting chai (one extra life this run) 5. The scripted player ends the game with
-  18 tokens. Waiting on play. (Rahul asked what this means on 14 Dec; explained in the project thread.)
 - Do any Hindi boards read wrong? Rahul will check.
 - How much should the trickle be slowed, and is the boss too easy? Waiting on Rahul's next recording.
