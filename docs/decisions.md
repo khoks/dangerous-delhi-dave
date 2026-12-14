@@ -26,11 +26,12 @@ chose it and Rahul has not overruled it. Newest last.
 | 19 | 14 Dec 2026 | Upgrades are bought at stalls, not found; tokens bank once per level; replays cannot farm score. | default | Otherwise Level 1 becomes a token farm. |
 | 20 | 14 Dec 2026 | Challans and the ticket gate wait for the Metro and road stages. | default | They need a gate to jump or a policeman to squirt. |
 | 21 | 14 Dec 2026 | Repository `khoks/dangerous-delhi-dave`, **public**, portrait kept. | Rahul | Free GitHub Pages needs a public repository. |
+| 22 | 14 Dec 2026 | The tally's plan keeps showing a missed kulhad and postcard. | Rahul | "keep showing". No change to the game. |
+| 23 | 14 Dec 2026 | The save should follow Rahul's Claude account between devices. | Rahul | "yes". To build: the page asks permission once, then keeps the save record with the account; the browser copy stays as a fallback. Not scheduled yet. |
+| 24 | 14 Dec 2026 | The water trickle (a drop every 1.5 s on the move) is too kind. | Rahul | "its too kind". To tune down, by how much to be set from Rahul's next recording of Version 18, which will also show whether the first boss is now too easy. |
+| 25 | 14 Dec 2026 | Token prices stay as they are for now: a ride 1, cutting chai 5, wider nozzle 8, longer jet 8, banta belt 12. | Rahul | "prices feel right for now". Tokens start at 0; the eight levels hold 49 (14, 11, 4, 2, 7, 4, 5, 2), each banked once. Revisit after play. |
 
 ## Open questions for Rahul
 
-- Should the tally's plan keep showing a missed kulhad and postcard, or should those two stay hidden?
-- Should the save follow Rahul's Claude account between devices? (Not built; the page would ask permission once.)
-- Are prices and the 49 starting tokens right? Nobody has played them yet.
-- Is the trickle (a drop per 1.5 s) too kind, and is the boss now too easy? Waiting on a recording.
-- Do any Hindi boards read wrong?
+- Do any Hindi boards read wrong? Rahul will check.
+- How much should the trickle be slowed, and is the boss too easy? Waiting on Rahul's next recording.
