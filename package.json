@@ -9,7 +9,9 @@
     "test:quick": "node test2/harness.js test2/smoke.js test2/water.js test2/fair.js test2/boss.js test2/aim.js test2/flow.js test2/sound.js test2/smog.js test2/creatures.js test2/lessons.js",
     "check": "npm run build && npm test",
     "serve": "python3 -m http.server 8080 --directory dist",
-    "start": "npm run build && npm run serve"
+    "start": "npm run build && npm run serve",
+    "site": "python3 build2.py && python3 tools/make_site.py",
+    "site:art": "python3 build2.py && node tools/site_art.js"
   },
   "devDependencies": {
     "playwright": "1.63.0"
