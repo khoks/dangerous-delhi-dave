@@ -22,6 +22,7 @@ chat; the title screen has shown its version since Version 14. Dates before 24 N
 | 14 Dec | Pass 9, V17 | Sound: limiter, five themes, seven place beds, fifteen sound marks, three volume sliders. 437 checks. |
 | 14 Dec | Pass 10, V18 | The Delhi Metro map as the hub, stars, tokens and a bazaar, josh, postcards, a versioned save, Malcha Mahal moved to the Ridge. 608 checks; 50 of 50 deliberate faults caught. |
 | 14 Dec | This repository | Source recovered from the published game's source bundle; rebuilt page matches the live page. |
+| 14 Dec | Title skyline | Rahul asked for a more detailed, more Delhi skyline behind the title and the banner. Redrawn in layers: the new city and the Lotus Temple in the haze; Jama Masjid, Qutub Minar, Humayun's Tomb, India Gate with the sun through its arch, and the Red Fort's Lahori Gate; a Yellow Line train on the viaduct; Old Delhi rooftops with tanks, dishes, aerials, wires and pigeons. |
 
 ## Baselines kept in `dist/`
 
